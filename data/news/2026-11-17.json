@@ -1,0 +1,221 @@
+[
+ {
+  "time": "08:58",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "工信部批准《人工智能 关键基础技术 具身智能数据生成系统技术要求》等274项行业标准",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932536176.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "11-16 16:32",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "欧洲央行副行长警告：人工智能估值过高及公共债务高企威胁金融稳定",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931819558.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12:02",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "商务部等9部门：充分运用大数据、云计算、人工智能等信息技术 提升再生资源回收行业数字化、智能化发展水平",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932752618.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "00:01",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "IBM、费米实验室与英伟达将推出量子协同设计平台",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932194221.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "03:13",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储哈马克表示 倾向于稳步、缓慢地逐步加息",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932219389.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:40",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储加息新信号",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932251112.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:41",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "华泰证券：内需消费景气或底部反转 涨价链、制造、AI链结构性亮点延续",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932315178.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:57",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "福建：深化AI专业大模型在电网、发电、油气等行业深度应用 鼓励企业实施数字化升级",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932522898.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11-16 15:08",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "AII卫星通信工作组会议在无锡召开",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931758122.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11-16 16:56",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "荣旗科技：当前未涉及物理AI和人形机器人研发",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931838146.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11-16 18:56",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "贝莱德智库负责人称市场对美联储加息的预期过于偏鹰",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931925990.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12:15",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "宇树王兴兴：未来机器人对算力的需求可能远超绝大部分人想象",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932755575.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:27",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "先导智能：固态电池设备已实现批量交付并持续获得客户复购订单",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932471653.html",
+  "raw": 6,
+  "score": 6
+ }
+]

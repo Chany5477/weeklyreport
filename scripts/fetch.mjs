@@ -89,14 +89,21 @@ async function getDaily(sym, secid) {
     if (a.length > 30) return { rows: a, src: '腾讯行情' };
     throw new Error('short');
   } catch (e) {
+    if (e.message !== 'short') console.warn(`  ${sym} 腾讯行情失败：${e.message}`);
     try {
       const a = await eastDay(secid);
       if (a.length > 30) return { rows: a, src: '东方财富' };
       throw e;
-    } catch {
-      const a = await sinaDay(sym);
-      if (a.length > 30) return { rows: a, src: '新浪财经' };
-      throw e;
+    } catch (e2) {
+      if (e2.message !== 'short') console.warn(`  ${sym} 东方财富失败：${e2.message}`);
+      try {
+        const a = await sinaDay(sym);
+        if (a.length > 30) return { rows: a, src: '新浪财经' };
+        throw e2;
+      } catch (e3) {
+        console.warn(`  ${sym} 新浪财经失败：${e3.message}`);
+        throw e3;
+      }
     }
   }
 }
@@ -374,16 +381,25 @@ async function main() {
   const srcUsed = new Set();
 
   // 指数：先把日线抓回来，确定"已收完的周"之后再统一分析，保证各指数口径一致
+  // 单个指数失败只记 check 不退出——之前这里裸调用，一个指数挂了整个进程就崩，连 latest.json 都写不出
   const idxList = [];
   let shRows = null;
   const rawIdx = [];
+  const failedIdx = [];
   for (const it of INDICES) {
     const secid = it.sym.startsWith('sh') ? '1.' + it.sym.slice(2) : '0.' + it.sym.slice(2);
-    const { rows, src } = await getDaily(it.sym, secid);
-    srcUsed.add('指数日线/' + src);
-    if (it.sym === 'sh000001') shRows = rows;
-    rawIdx.push({ it, rows });
+    try {
+      const { rows, src } = await getDaily(it.sym, secid);
+      srcUsed.add('指数日线/' + src);
+      if (it.sym === 'sh000001') shRows = rows;
+      rawIdx.push({ it, rows });
+    } catch (e) {
+      console.warn(`⚠️ ${it.name} 日线腾讯/东财/新浪三个源全部失败：${e.message}`);
+      failedIdx.push(it.name);
+    }
   }
+  if (!shRows) throw new Error('上证指数日线无法获取（腾讯/东方财富/新浪均不可达），周报无法生成——这通常意味着云端对这些行情源整体断网');
+  if (failedIdx.length) checks.push({ key: '指数完整性', ok: false, msg: `${failedIdx.join('、')} 日线获取失败` });
   const anchorIdx = closedWeekAnchor(shRows);   // 周五收盘前回退到上一个周五
   for (const { it, rows } of rawIdx) {
     const a = analyzeIndex(rows.slice(0, anchorIdx + 1));

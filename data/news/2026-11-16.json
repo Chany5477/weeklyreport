@@ -1,0 +1,220 @@
+[
+ {
+  "time": "11-14 22:32",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储柯林斯：美联储可能不得不比近期预期更多地加息",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": {
+   "name": "电子",
+   "chg": -5.99,
+   "side": "bot"
+  },
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611143931376340.html",
+  "raw": 8,
+  "score": 12
+ },
+ {
+  "time": "00:13",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "并表不足3个月 子公司获天价存储订单！游族网络：营收影响有限",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611153931478431.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "09:10",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "AI造富潮VS高利率“冰封”：美国楼市冰火两重天",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "房地产",
+   "建筑材料"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611153931488331.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "14:13",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "“晚上都睡不着觉”：存储涨价鲸吞汽车利润",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931732168.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "14:36",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "商务部：根据中国—东盟自贸区3.0版升级议定书的未来工作计划 将就人工智能等领域进一步开展磋商合作",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931745992.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "14:51",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "英国第三季度GDP增速显著高于预期 使得英国央行加息压力上升",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931752636.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "04:53",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "据报道 三星将在美国为SpaceX生产卫星芯片",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931537569.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:57",
+  "phase": "盘前",
+  "tag": "周期",
+  "text": "下半年以来QDII基金业绩“大洗牌” 原油类、港股创新药类净值增长率领跑",
+  "secs": [
+   "有色金属",
+   "石油石化",
+   "交通运输",
+   "医药生物"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931530966.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:52",
+  "phase": "盘前",
+  "tag": "周期",
+  "text": "金价跌了 兰州老板的黄金品牌还在涨价 买枚戒指要等15个月 曾靠一家店年入5亿",
+  "secs": [
+   "有色金属",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611143931356129.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "09:51",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "郭明錤：英伟达换帅 谷歌TPU借OpenAI、Anthropic订单扩大业务",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931598791.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12:50",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "华为云携手福龙马官宣新一代清扫机器人启动预售，以物理AI重塑环卫具身智能",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931671818.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "14:07",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "电科芯片：电机驱动芯片尚未完成机器人客户适配选型",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931727353.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "09:22",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "光华科技：硫化锂产品已推向市场，产能、验证及订单正按计划稳步推进",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611163931583145.html",
+  "raw": 6,
+  "score": 6
+ }
+]

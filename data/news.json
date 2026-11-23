@@ -1,41 +1,44 @@
 {
-  "2026-11-09": {
+  "2026-11-16": {
     "events": [
       {
-        "time": "10:31",
-        "phase": "盘中",
-        "tag": "政策",
-        "text": "对美加征关税继续暂停24%税率，缓和出口链与科技风险偏好",
+        "time": "11-14 22:32",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储柯林斯称可能不得不比预期更多加息，海外流动性收紧预期压制A股风险偏好。",
         "secs": [
-          "电子",
-          "机械设备",
-          "电力设备"
+          "有色金属",
+          "电子"
         ],
-        "align": null,
+        "align": {
+          "name": "电子",
+          "chg": -5.99,
+          "side": "bot"
+        },
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926051572.html",
+        "url": "https://finance.eastmoney.com/a/202611143931376340.html",
         "raw": 8,
-        "score": 10,
+        "score": 12,
         "llm": true
       },
       {
-        "time": "00:17",
-        "phase": "盘前",
-        "tag": "政策",
-        "text": "国常会首提完善资本市场稳市机制，提振市场内在稳定性预期",
+        "time": "14:51",
+        "phase": "盘中",
+        "tag": "海外",
+        "text": "英国三季度GDP显著高于预期，英央行加息压力上升，全球利率上行担忧拖累成长股。",
         "secs": [],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611083925687598.html",
-        "raw": 8,
+        "url": "https://finance.eastmoney.com/a/202611163931752636.html",
+        "raw": 10,
         "score": 10,
         "llm": true
       },
       {
-        "time": "11:56",
+        "time": "14:13",
         "phase": "盘中",
-        "tag": "科技",
-        "text": "AI缺电叙事升温，算力与电力设备需求预期扰动板块分化",
+        "tag": "周期",
+        "text": "存储涨价鲸吞汽车利润，成本压力凸显，电子、通信等科技板块承压领跌。",
         "secs": [
           "电子",
           "计算机",
@@ -43,79 +46,71 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926107864.html",
+        "url": "https://finance.eastmoney.com/a/202611163931732168.html",
         "raw": 8,
-        "score": 8,
+        "score": 10,
         "llm": true
       }
     ],
     "pool": [
       {
-        "time": "11-07 18:07",
+        "time": "11-14 22:32",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储柯林斯：美联储可能不得不比近期预期更多地加息",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": {
+          "name": "电子",
+          "chg": -5.99,
+          "side": "bot"
+        },
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611143931376340.html",
+        "raw": 8,
+        "score": 12
+      },
+      {
+        "time": "00:13",
         "phase": "盘前",
         "tag": "科技",
-        "text": "超3亿元算力订单 格力中标中国移动、中国铁塔集采",
+        "text": "并表不足3个月 子公司获天价存储订单！游族网络：营收影响有限",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611153931478431.html",
+        "raw": 8,
+        "score": 10
+      },
+      {
+        "time": "09:10",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "AI造富潮VS高利率“冰封”：美国楼市冰火两重天",
         "secs": [
           "电子",
           "计算机",
           "通信",
-          "医药生物"
+          "房地产",
+          "建筑材料"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611073925521441.html",
-        "raw": 11,
-        "score": 11
-      },
-      {
-        "time": "00:17",
-        "phase": "盘前",
-        "tag": "政策",
-        "text": "国常会部署重点工作 首提完善资本市场稳市机制",
-        "secs": [],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611083925687598.html",
-        "raw": 8,
-        "score": 10
-      },
-      {
-        "time": "07:15",
-        "phase": "盘前",
-        "tag": "政策",
-        "text": "外储规模连续7个月站上3.4万亿美元 央行黄金储备“24连增”",
-        "secs": [
-          "有色金属",
-          "石油石化",
-          "交通运输"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093925710080.html",
+        "url": "https://finance.eastmoney.com/a/202611153931488331.html",
         "raw": 10,
         "score": 10
       },
       {
-        "time": "10:31",
+        "time": "14:13",
         "phase": "盘中",
-        "tag": "海外",
-        "text": "国务院关税税则委员会：11月10日起2个月内继续暂停实施24%的对美加征关税税率 保留10%的对美加征关税税率",
-        "secs": [
-          "电子",
-          "机械设备",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926051572.html",
-        "raw": 8,
-        "score": 10
-      },
-      {
-        "time": "11-07 16:27",
-        "phase": "盘前",
-        "tag": "政策",
-        "text": "IMF总裁：各国央行需考量AI驱动增长或放缓",
+        "tag": "科技",
+        "text": "“晚上都睡不着觉”：存储涨价鲸吞汽车利润",
         "secs": [
           "电子",
           "计算机",
@@ -123,73 +118,15 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611073925507282.html",
-        "raw": 10,
+        "url": "https://finance.eastmoney.com/a/202611163931732168.html",
+        "raw": 8,
         "score": 10
       },
       {
-        "time": "11-08 14:00",
-        "phase": "盘前",
+        "time": "14:36",
+        "phase": "盘中",
         "tag": "政策",
-        "text": "周末要闻汇总：国常会要求完善资本市场稳市机制 增强股市内在稳定性",
-        "secs": [],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611083925610461.html",
-        "raw": 8,
-        "score": 10
-      },
-      {
-        "time": "11-08 14:42",
-        "phase": "盘前",
-        "tag": "政策",
-        "text": "央行连续24个月增持黄金 创近两年最大加仓手笔",
-        "secs": [
-          "有色金属",
-          "石油石化",
-          "交通运输"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611083925612079.html",
-        "raw": 10,
-        "score": 10
-      },
-      {
-        "time": "00:04",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "非农超预期 美联储鹰声未止",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611083925687135.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "06:02",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美联储12月加息的概率为78%",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093925728446.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "08:24",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "苹果披露人形机器人自主控制系统HALO 物理AI有望加速落地",
+        "text": "商务部：根据中国—东盟自贸区3.0版升级议定书的未来工作计划 将就人工智能等领域进一步开展磋商合作",
         "secs": [
           "电子",
           "计算机",
@@ -197,15 +134,27 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093925746737.html",
-        "raw": 8,
-        "score": 8
+        "url": "https://finance.eastmoney.com/a/202611163931745992.html",
+        "raw": 10,
+        "score": 10
       },
       {
-        "time": "10:09",
+        "time": "14:51",
         "phase": "盘中",
+        "tag": "政策",
+        "text": "英国第三季度GDP增速显著高于预期 使得英国央行加息压力上升",
+        "secs": [],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611163931752636.html",
+        "raw": 10,
+        "score": 10
+      },
+      {
+        "time": "04:53",
+        "phase": "盘前",
         "tag": "科技",
-        "text": "江苏雷利、雷赛智能领涨！物理AI再迎催化：苹果机器人自主控制系统HALO验证泛化能力",
+        "text": "据报道 三星将在美国为SpaceX生产卫星芯片",
         "secs": [
           "电子",
           "计算机",
@@ -216,72 +165,48 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926032550.html",
+        "url": "https://finance.eastmoney.com/a/202611163931537569.html",
         "raw": 8,
         "score": 8
       },
       {
-        "time": "11-08 18:05",
+        "time": "07:57",
         "phase": "盘前",
-        "tag": "科技",
-        "text": "AI辅助设计禽流感疫苗动物实验获进展",
+        "tag": "周期",
+        "text": "下半年以来QDII基金业绩“大洗牌” 原油类、港股创新药类净值增长率领跑",
         "secs": [
-          "电子",
-          "计算机",
-          "通信",
+          "有色金属",
+          "石油石化",
+          "交通运输",
           "医药生物"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611083925637017.html",
+        "url": "https://finance.eastmoney.com/a/202611163931530966.html",
         "raw": 8,
         "score": 8
       },
       {
-        "time": "11:56",
-        "phase": "盘中",
-        "tag": "科技",
-        "text": "“AI缺电”具象化了：Anthropic砸钱“截胡”发电设备订单 金额或创纪录",
+        "time": "08:52",
+        "phase": "盘前",
+        "tag": "周期",
+        "text": "金价跌了 兰州老板的黄金品牌还在涨价 买枚戒指要等15个月 曾靠一家店年入5亿",
         "secs": [
-          "电子",
-          "计算机",
-          "通信"
+          "有色金属",
+          "石油石化",
+          "交通运输"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926107864.html",
+        "url": "https://finance.eastmoney.com/a/202611143931356129.html",
         "raw": 8,
         "score": 8
       },
       {
-        "time": "13:49",
+        "time": "09:51",
         "phase": "盘中",
-        "tag": "海外",
-        "text": "算力涨价与关税缓和共振 科创芯片设计ETF易方达涨2.11%",
-        "secs": [
-          "电子",
-          "机械设备",
-          "电力设备",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926172023.html",
-        "raw": 7,
-        "score": 7
-      }
-    ],
-    "attribution": "关税缓和与国常会稳市机制提振风险偏好，煤炭通信军工领涨；AI缺电与海外鹰派扰动下电力设备等承压，指数小幅收涨。",
-    "by": "DeepSeek"
-  },
-  "2026-11-10": {
-    "events": [
-      {
-        "time": "07:33",
-        "phase": "盘前",
         "tag": "科技",
-        "text": "AI算力拉动PCB订单高增、量价齐升，提振电子、通信板块领涨。",
+        "text": "郭明錤：英伟达换帅 谷歌TPU借OpenAI、Anthropic订单扩大业务",
         "secs": [
           "电子",
           "计算机",
@@ -289,35 +214,74 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103926662986.html",
+        "url": "https://finance.eastmoney.com/a/202611163931598791.html",
         "raw": 8,
-        "score": 8,
-        "llm": true
+        "score": 8
       },
       {
-        "time": "07:44",
-        "phase": "盘前",
+        "time": "12:50",
+        "phase": "盘中",
         "tag": "科技",
-        "text": "储能企业加速入局AIDC赛道，强化算力产业链景气预期，带动电子通信走强。",
+        "text": "华为云携手福龙马官宣新一代清扫机器人启动预售，以物理AI重塑环卫具身智能",
         "secs": [
           "电子",
           "计算机",
           "通信",
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611163931671818.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "14:07",
+        "phase": "盘中",
+        "tag": "科技",
+        "text": "电科芯片：电机驱动芯片尚未完成机器人客户适配选型",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信",
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611163931727353.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "09:22",
+        "phase": "盘前",
+        "tag": "产业",
+        "text": "光华科技：硫化锂产品已推向市场，产能、验证及订单正按计划稳步推进",
+        "secs": [
           "电力设备",
           "汽车"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103926619292.html",
-        "raw": 8,
-        "score": 8,
-        "llm": true
-      },
+        "url": "https://finance.eastmoney.com/a/202611163931583145.html",
+        "raw": 6,
+        "score": 6
+      }
+    ],
+    "attribution": "美联储官员放鹰、英国加息压力升温，海外利率上行担忧压制风险偏好，叠加存储涨价挤压利润，科技电子通信重挫，资金转向银行煤炭等低估值周期股。",
+    "by": "DeepSeek"
+  },
+  "2026-11-17": {
+    "events": [
       {
-        "time": "10:58",
-        "phase": "盘中",
+        "time": "11-16 16:32",
+        "phase": "盘前",
         "tag": "海外",
-        "text": "英伟达据悉有意放缓芯片订单，对电子板块形成扰动，但当日仍收涨。",
+        "text": "欧洲央行副行长警告AI估值过高与公共债务风险，压制科技成长情绪。",
         "secs": [
           "电子",
           "计算机",
@@ -325,7 +289,40 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927167320.html",
+        "url": "https://finance.eastmoney.com/a/202611163931819558.html",
+        "raw": 10,
+        "score": 10,
+        "llm": true
+      },
+      {
+        "time": "07:40",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储加息新信号叠加官员偏鹰表态，海外流动性预期收紧压制风险偏好。",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173932251112.html",
+        "raw": 8,
+        "score": 8,
+        "llm": true
+      },
+      {
+        "time": "07:41",
+        "phase": "盘前",
+        "tag": "资金",
+        "text": "华泰证券称内需消费景气或底部反转，呼应家电、食品饮料逆势领涨。",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173932315178.html",
         "raw": 8,
         "score": 8,
         "llm": true
@@ -333,10 +330,58 @@
     ],
     "pool": [
       {
-        "time": "00:53",
+        "time": "08:58",
+        "phase": "盘前",
+        "tag": "政策",
+        "text": "工信部批准《人工智能 关键基础技术 具身智能数据生成系统技术要求》等274项行业标准",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173932536176.html",
+        "raw": 10,
+        "score": 10
+      },
+      {
+        "time": "11-16 16:32",
+        "phase": "盘前",
+        "tag": "政策",
+        "text": "欧洲央行副行长警告：人工智能估值过高及公共债务高企威胁金融稳定",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611163931819558.html",
+        "raw": 10,
+        "score": 10
+      },
+      {
+        "time": "12:02",
+        "phase": "盘中",
+        "tag": "政策",
+        "text": "商务部等9部门：充分运用大数据、云计算、人工智能等信息技术 提升再生资源回收行业数字化、智能化发展水平",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173932752618.html",
+        "raw": 10,
+        "score": 10
+      },
+      {
+        "time": "00:01",
         "phase": "盘前",
         "tag": "科技",
-        "text": "欧盟拟向“成瘾设计”开刀：社交媒体、AI聊天机器人面临新规",
+        "text": "IBM、费米实验室与英伟达将推出量子协同设计平台",
         "secs": [
           "电子",
           "计算机",
@@ -347,82 +392,37 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103926615613.html",
-        "raw": 8,
-        "score": 10
-      },
-      {
-        "time": "14:53",
-        "phase": "盘中",
-        "tag": "政策",
-        "text": "新加坡推出央行黄金托管服务",
-        "secs": [
-          "有色金属",
-          "石油石化",
-          "交通运输"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927269930.html",
-        "raw": 10,
-        "score": 10
-      },
-      {
-        "time": "14:55",
-        "phase": "盘中",
-        "tag": "政策",
-        "text": "欧洲央行管委穆兰预计法国2026年GDP增长约0.3%",
-        "secs": [],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927271826.html",
-        "raw": 10,
-        "score": 10
-      },
-      {
-        "time": "05:27",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "加拿大方面称 将针对美国进口商品的广泛关税宽减措施延长一年",
-        "secs": [
-          "电子",
-          "机械设备",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103926640324.html",
+        "url": "https://finance.eastmoney.com/a/202611173932194221.html",
         "raw": 8,
         "score": 8
       },
       {
-        "time": "06:28",
+        "time": "03:13",
         "phase": "盘前",
         "tag": "海外",
-        "text": "美联储12月加息的概率为84.2%",
+        "text": "美联储哈马克表示 倾向于稳步、缓慢地逐步加息",
         "secs": [
           "有色金属",
           "电子"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103926661078.html",
+        "url": "https://finance.eastmoney.com/a/202611173932219389.html",
         "raw": 8,
         "score": 8
       },
       {
-        "time": "07:33",
+        "time": "07:40",
         "phase": "盘前",
-        "tag": "科技",
-        "text": "AI算力拉动订单高增 PCB产业链迎来量价齐升",
+        "tag": "海外",
+        "text": "美联储加息新信号",
         "secs": [
-          "电子",
-          "计算机",
-          "通信"
+          "有色金属",
+          "电子"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103926662986.html",
+        "url": "https://finance.eastmoney.com/a/202611173932251112.html",
         "raw": 8,
         "score": 8
       },
@@ -430,7 +430,41 @@
         "time": "07:41",
         "phase": "盘前",
         "tag": "科技",
-        "text": "欧盟计划打击AI聊天机器人 Meta、谷歌等大型科技公司或受影响",
+        "text": "华泰证券：内需消费景气或底部反转 涨价链、制造、AI链结构性亮点延续",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173932315178.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "08:57",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "福建：深化AI专业大模型在电网、发电、油气等行业深度应用 鼓励企业实施数字化升级",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信",
+          "电力设备",
+          "汽车"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173932522898.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "11-16 15:08",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "AII卫星通信工作组会议在无锡召开",
         "secs": [
           "电子",
           "计算机",
@@ -441,206 +475,68 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103926764747.html",
+        "url": "https://finance.eastmoney.com/a/202611163931758122.html",
         "raw": 8,
         "score": 8
       },
       {
-        "time": "07:44",
+        "time": "11-16 16:56",
         "phase": "盘前",
         "tag": "科技",
-        "text": "储能企业加速入局AIDC赛道",
+        "text": "荣旗科技：当前未涉及物理AI和人形机器人研发",
         "secs": [
           "电子",
           "计算机",
           "通信",
-          "电力设备",
-          "汽车"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103926619292.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "08:56",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "688138宣布，扩产“芯片底片”！",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103926902966.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "10:05",
-        "phase": "盘中",
-        "tag": "海外",
-        "text": "加拿大延长对部分美国进口商品的关税减免至2028年",
-        "secs": [
-          "电子",
           "机械设备",
+          "国防军工",
           "电力设备"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927137293.html",
+        "url": "https://finance.eastmoney.com/a/202611163931838146.html",
         "raw": 8,
         "score": 8
       },
       {
-        "time": "10:48",
-        "phase": "盘中",
-        "tag": "政策",
-        "text": "国家发改委：丰富银发消费业态 增加银发旅游列车和邮轮游产品供给",
-        "secs": [
-          "食品饮料",
-          "社会服务",
-          "商贸零售"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927165240.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "10:58",
-        "phase": "盘中",
-        "tag": "科技",
-        "text": "英伟达据悉有意放缓芯片订单",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927167320.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-09 16:01",
+        "time": "11-16 18:56",
         "phase": "盘前",
         "tag": "海外",
-        "text": "商务部新闻发言人就调整不可靠实体清单措施答记者问",
-        "secs": [
-          "电子",
-          "机械设备",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926256748.html",
-        "raw": 6,
-        "score": 8
-      },
-      {
-        "time": "11-09 19:42",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "聚灿光电：拟定增募资不超15亿元 用于红黄光外延片及芯片扩产升级项目等",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926427753.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-09 21:17",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "剑桥科技回应：砍单传闻不实 高速光模块订单需求旺盛已做好批量交付准备",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926512313.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11:09",
-        "phase": "盘中",
-        "tag": "海外",
-        "text": "印度对华未处理气相二氧化硅作出第一次反倾销日落复审终裁，建议继续征收为期5年的反倾销税",
-        "secs": [
-          "电子",
-          "机械设备",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927172985.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "09:15",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美国10月CPI前瞻：增速或明显放缓 美联储加息路径生变数？",
+        "text": "贝莱德智库负责人称市场对美联储加息的预期过于偏鹰",
         "secs": [
           "有色金属",
           "电子"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103926894280.html",
-        "raw": 6,
-        "score": 6
+        "url": "https://finance.eastmoney.com/a/202611163931925990.html",
+        "raw": 8,
+        "score": 8
       },
       {
-        "time": "11-09 16:59",
-        "phase": "盘前",
-        "tag": "产业",
-        "text": "风范股份：中标国家电网项目金额约8669万元",
+        "time": "12:15",
+        "phase": "盘中",
+        "tag": "科技",
+        "text": "宇树王兴兴：未来机器人对算力的需求可能远超绝大部分人想象",
         "secs": [
-          "电力设备",
-          "汽车"
+          "电子",
+          "计算机",
+          "通信",
+          "机械设备",
+          "国防军工",
+          "电力设备"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926304344.html",
-        "raw": 6,
-        "score": 6
+        "url": "https://finance.eastmoney.com/a/202611173932755575.html",
+        "raw": 8,
+        "score": 8
       },
       {
-        "time": "11-09 17:10",
+        "time": "08:27",
         "phase": "盘前",
         "tag": "产业",
-        "text": "GE Vernova获德国风电项目新订单 将供应3台风力涡轮机",
-        "secs": [
-          "电力设备",
-          "汽车"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926315632.html",
-        "raw": 6,
-        "score": 6
-      },
-      {
-        "time": "11-09 19:51",
-        "phase": "盘前",
-        "tag": "产业",
-        "text": "上纬新材：消费级具身智能机器人相关订单能否实现快速增长、增长能否持续 均存在不确定性",
+        "text": "先导智能：固态电池设备已实现批量交付并持续获得客户复购订单",
         "secs": [
           "机械设备",
           "国防军工",
@@ -648,61 +544,40 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611093926434343.html",
+        "url": "https://finance.eastmoney.com/a/202611173932471653.html",
         "raw": 6,
         "score": 6
       }
     ],
-    "attribution": "AI算力链订单高增与储能入局AIDC提振电子、通信、传媒走强，石油石化、煤炭等周期板块回落，指数窄幅收涨。",
+    "attribution": "海外AI估值警告与美联储加息信号压制科技成长，传媒通信领跌；内需消费预期回暖带动家电食品饮料逆势走强。",
     "by": "DeepSeek"
   },
-  "2026-11-11": {
+  "2026-11-18": {
     "events": [
       {
-        "time": "00:09",
+        "time": "11-17 15:20",
+        "phase": "盘前",
+        "tag": "政策",
+        "text": "外交部回应美升级芯片出口管制，称将采取必要措施，压制半导体风险偏好。",
+        "secs": [
+          "电子",
+          "机械设备",
+          "电力设备",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173932835042.html",
+        "raw": 13,
+        "score": 15,
+        "llm": true
+      },
+      {
+        "time": "11-17 20:29",
         "phase": "盘前",
         "tag": "海外",
-        "text": "美国10月CPI再超预期，市场押注美联储12月加息，海外流动性收紧压制风险偏好。",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": 3.56,
-          "side": "top"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927655694.html",
-        "raw": 13,
-        "score": 19,
-        "llm": true
-      },
-      {
-        "time": "12:53",
-        "phase": "盘中",
-        "tag": "海外",
-        "text": "高盛预计美联储明年3月第三度加息、降息推迟至明年底，长端利率预期抬升。",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": 3.56,
-          "side": "top"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928272875.html",
-        "raw": 8,
-        "score": 14,
-        "llm": true
-      },
-      {
-        "time": "13:38",
-        "phase": "盘中",
-        "tag": "周期",
-        "text": "存储厂商酝酿新一轮涨价且先涨企业级，强化电子板块涨价与景气预期。",
+        "text": "美商务部限制远程获取先进半导体措施，中方回应，加剧电子板块外部不确定性。",
         "secs": [
           "电子",
           "计算机",
@@ -710,168 +585,143 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928298848.html",
+        "url": "https://finance.eastmoney.com/a/202611173933075287.html",
+        "raw": 10,
+        "score": 12,
+        "llm": true
+      },
+      {
+        "time": "08:23",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "英伟达上调2028财年营收增长预期至75%，云订单达2.5万亿美元，提振通信电子。",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183933570366.html",
         "raw": 8,
-        "score": 10,
+        "score": 8,
         "llm": true
       }
     ],
     "pool": [
       {
-        "time": "00:09",
+        "time": "11-17 15:20",
         "phase": "盘前",
         "tag": "海外",
-        "text": "美国10月CPI通胀再度超预期 市场押注美联储12月加息已成定局",
+        "text": "外交部回应美升级芯片出口管制：典型的经济胁迫和“长臂管辖” 中方将采取必要措施",
+        "secs": [
+          "电子",
+          "机械设备",
+          "电力设备",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173932835042.html",
+        "raw": 13,
+        "score": 15
+      },
+      {
+        "time": "11-17 15:59",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "三星收缩8英寸代工业务 韩芯片设计企业面临断供风险",
+        "secs": [
+          "电子",
+          "机械设备",
+          "电力设备",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173932865348.html",
+        "raw": 13,
+        "score": 13
+      },
+      {
+        "time": "11-17 22:25",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "英伟达董事会设立国家安全与出口管制监督委员会",
+        "secs": [
+          "电子",
+          "机械设备",
+          "电力设备",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173933218472.html",
+        "raw": 13,
+        "score": 13
+      },
+      {
+        "time": "06:23",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储12月加息25个基点的概率为96.8%",
         "secs": [
           "有色金属",
           "电子"
         ],
         "align": {
-          "name": "电子",
-          "chg": 3.56,
-          "side": "top"
+          "name": "有色金属",
+          "chg": -2.81,
+          "side": "bot"
         },
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927655694.html",
-        "raw": 13,
-        "score": 19
+        "url": "https://finance.eastmoney.com/a/202611183933336611.html",
+        "raw": 8,
+        "score": 12
       },
       {
-        "time": "09:11",
+        "time": "11-17 20:29",
         "phase": "盘前",
-        "tag": "海外",
-        "text": "CPI砸崩美债！华尔街将美联储“暴力加息”纳入定价",
+        "tag": "政策",
+        "text": "美商务部发布限制远程获取先进半导体相关措施 中方回应",
         "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": 3.56,
-          "side": "top"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928139835.html",
-        "raw": 13,
-        "score": 19
-      },
-      {
-        "time": "08:16",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美联储鲍曼研判：通胀正扩大年内或再加息 美股恐因AI大幅回调！",
-        "secs": [
-          "有色金属",
           "电子",
           "计算机",
           "通信"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113927969589.html",
-        "raw": 13,
-        "score": 15
+        "url": "https://finance.eastmoney.com/a/202611173933075287.html",
+        "raw": 10,
+        "score": 12
       },
       {
-        "time": "10:04",
+        "time": "11-17 20:33",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储穆萨莱姆表示春季前可能需要“数次”加息",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": {
+          "name": "有色金属",
+          "chg": -2.81,
+          "side": "bot"
+        },
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173933078353.html",
+        "raw": 8,
+        "score": 12
+      },
+      {
+        "time": "12:49",
         "phase": "盘中",
-        "tag": "海外",
-        "text": "“鹰风”席卷美联储！美国通胀阴霾挥之不去 又一官员呼吁渐进加息",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": 3.56,
-          "side": "top"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928220326.html",
-        "raw": 8,
-        "score": 14
-      },
-      {
-        "time": "11-10 17:00",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美联储理事Waller支持12月加息",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": 3.56,
-          "side": "top"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927360842.html",
-        "raw": 8,
-        "score": 14
-      },
-      {
-        "time": "11-10 21:34",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "交易员加大对美联储到2027年中期至少加息两次的押注",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": 3.56,
-          "side": "top"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927574468.html",
-        "raw": 8,
-        "score": 14
-      },
-      {
-        "time": "11-10 21:35",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "交易员提高对美联储下月加息0.5个百分点的押注",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": 3.56,
-          "side": "top"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927583180.html",
-        "raw": 8,
-        "score": 14
-      },
-      {
-        "time": "12:53",
-        "phase": "盘中",
-        "tag": "海外",
-        "text": "高盛更新美联储利率预测：明年3月第三度加息 降息推迟至明年底",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": 3.56,
-          "side": "top"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928272875.html",
-        "raw": 8,
-        "score": 14
-      },
-      {
-        "time": "00:03",
-        "phase": "盘前",
         "tag": "科技",
-        "text": "亚马逊旗下Ring正式进军AI机器人赛道 推迟六年的安防无人机终于亮相",
+        "text": "英伟达、AMD、三星都来了！机器人独角兽Genesis融资5亿美元",
         "secs": [
           "电子",
           "计算机",
@@ -882,156 +732,92 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113927700478.html",
+        "url": "https://finance.eastmoney.com/a/202611183933865125.html",
         "raw": 8,
         "score": 10
       },
       {
-        "time": "11-10 17:31",
-        "phase": "盘前",
+        "time": "13:33",
+        "phase": "盘中",
         "tag": "政策",
-        "text": "英国央行监管官员称一些银行正削减人工智能相关风险敞口",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
+        "text": "“国常会上有人表态不会再频繁救市了”系谣言",
+        "secs": [],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927385916.html",
-        "raw": 10,
-        "score": 10
-      },
-      {
-        "time": "11:30",
-        "phase": "盘中",
-        "tag": "科技",
-        "text": "创业板指上涨0.99% 游戏、CPO概念走强 白酒股领跌",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信",
-          "食品饮料",
-          "社会服务",
-          "商贸零售"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928255732.html",
+        "url": "https://finance.eastmoney.com/a/202611183933884622.html",
         "raw": 8,
         "score": 10
       },
       {
-        "time": "13:38",
-        "phase": "盘中",
-        "tag": "科技",
-        "text": "存储厂商酝酿新一轮涨价 先涨的是企业级",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928298848.html",
-        "raw": 8,
-        "score": 10
-      },
-      {
-        "time": "02:54",
+        "time": "06:09",
         "phase": "盘前",
         "tag": "科技",
-        "text": "OpenAI据悉收购AI旅游规划助手Odessia",
+        "text": "英伟达称云产业的未交订单目前达到2.5万亿美元，较仅三个月前的2万亿美元增加",
         "secs": [
           "电子",
           "计算机",
-          "通信",
-          "食品饮料",
-          "社会服务",
-          "商贸零售"
+          "通信"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113927721938.html",
+        "url": "https://finance.eastmoney.com/a/202611183933332534.html",
         "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "07:27",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "英伟达临时CEO：云计算行业订单积压规模已达2.5万亿美元",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183933355851.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "08:21",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "打消50基点预期？美联储“三把手”：当前无需激进举措 加息节奏看AI！",
+        "secs": [
+          "有色金属",
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183933571721.html",
+        "raw": 6,
         "score": 8
       },
       {
         "time": "08:22",
         "phase": "盘前",
-        "tag": "科技",
-        "text": "减少对海量训练数据和人工编程的依赖 AI智能体让机器人快速掌握新技能",
+        "tag": "海外",
+        "text": "英国对以色列定居点企业实施制裁",
         "secs": [
           "电子",
-          "计算机",
-          "通信",
           "机械设备",
-          "国防军工",
           "电力设备"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113927991016.html",
+        "url": "https://finance.eastmoney.com/a/202611183933569929.html",
         "raw": 8,
         "score": 8
       },
       {
-        "time": "08:41",
+        "time": "08:23",
         "phase": "盘前",
         "tag": "科技",
-        "text": "湖北国光华中研发总部落户光谷 布局量子芯片中试线",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信",
-          "机械设备",
-          "国防军工",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113927996895.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "10:49",
-        "phase": "盘中",
-        "tag": "产业",
-        "text": "马斯克光伏布局加速：特斯拉百亿美元新厂正式动工 SpaceX新签设备订单",
-        "secs": [
-          "电力设备",
-          "汽车"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928238595.html",
-        "raw": 6,
-        "score": 8
-      },
-      {
-        "time": "11-10 16:25",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "光库科技：铌酸锂高速调制器芯片项目结项 节余募资1.92亿元补流",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信",
-          "电力设备",
-          "汽车"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611103927333145.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11:54",
-        "phase": "盘中",
-        "tag": "科技",
-        "text": "德明利：企业级存储业务规模及在手订单量快速增长",
+        "text": "英伟达2027财年Q3财报会：上调2028财年营收增长预期至75% 云产业未交付订单较Q2增加5000亿美元至25000亿美元",
         "secs": [
           "电子",
           "计算机",
@@ -1039,102 +825,724 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928266251.html",
+        "url": "https://finance.eastmoney.com/a/202611183933570366.html",
         "raw": 8,
         "score": 8
+      },
+      {
+        "time": "10:40",
+        "phase": "盘中",
+        "tag": "科技",
+        "text": "消息称英伟达安抚机器人生态伙伴 “物理 AI”投资不会急刹车",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信",
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183933833179.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "11-17 17:40",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "中芯国际：车规芯片订单需求自下半年开始明显提升",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173932950537.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "11-17 18:26",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "北京：鼓励工厂（算力设施）因地制宜开发利用分布式光伏等可再生能源 探索开展绿电直连",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信",
+          "电力设备",
+          "汽车"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173932970249.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "11-17 21:39",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "雷军APEC谈AI：下一步是走进物理世界 小米机器人已完成连续8小时作业",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信",
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611173933165081.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "13:46",
+        "phase": "盘中",
+        "tag": "制度",
+        "text": "汇金通等投资成立智算科技公司",
+        "secs": [
+          "非银金融"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183933891614.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "14:05",
+        "phase": "盘中",
+        "tag": "产业",
+        "text": "艾芬达子公司浙江云芯获北美头部机器人企业订单",
+        "secs": [
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183933902686.html",
+        "raw": 6,
+        "score": 6
       }
     ],
-    "attribution": "美国CPI超预期强化美联储加息预期，海外利率冲击压制风险偏好；存储涨价预期升温，资金集中流向通信、电子等科技成长板块，食品饮料等消费权重走弱。",
+    "attribution": "美方升级芯片出口管制压制风险偏好，但英伟达大幅上调营收预期、云订单积压达2.5万亿美元，带动通信电子走强，指数窄幅收涨。",
     "by": "DeepSeek"
   },
-  "2026-11-12": {
+  "2026-11-19": {
     "events": [
       {
-        "time": "11-11 23:16",
+        "time": "06:01",
         "phase": "盘前",
         "tag": "海外",
-        "text": "美元升至2025年5月以来最高，美联储加息押注升温，压制A股风险偏好。",
+        "text": "美联储纪要显示几乎所有官员预计还需加息，隔夜紧缩预期升温压制A股风险偏好。",
         "secs": [
           "有色金属",
-          "电子"
+          "电子",
+          "计算机",
+          "通信"
         ],
-        "align": {
-          "name": "有色金属",
-          "chg": -3.01,
-          "side": "bot"
-        },
+        "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928772219.html",
-        "raw": 8,
-        "score": 12,
-        "llm": true
-      },
-      {
-        "time": "11-11 23:36",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "野村预计美联储12月与明年3月各加息一次，海外流动性收紧预期拖累成长板块。",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "有色金属",
-          "chg": -3.01,
-          "side": "bot"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928782755.html",
-        "raw": 8,
-        "score": 12,
-        "llm": true
-      },
-      {
-        "time": "11-11 15:57",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美国通胀强劲推升加息预期，日本央行或被迫跟进收紧，全球资金面趋紧。",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "有色金属",
-          "chg": -3.01,
-          "side": "bot"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928395335.html",
+        "url": "https://finance.eastmoney.com/a/202611193934400189.html",
         "raw": 13,
-        "score": 17,
+        "score": 13,
+        "llm": true
+      },
+      {
+        "time": "00:39",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储沃勒称12月可能加息50个基点，激进紧缩信号加剧全球流动性担忧。",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183934260322.html",
+        "raw": 8,
+        "score": 10,
+        "llm": true
+      },
+      {
+        "time": "06:10",
+        "phase": "盘前",
+        "tag": "资金",
+        "text": "市场定价美联储12月加息25个基点概率92.7%，高利率预期压制成长股估值。",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934407848.html",
+        "raw": 8,
+        "score": 8,
         "llm": true
       }
     ],
     "pool": [
       {
-        "time": "11-11 15:57",
+        "time": "06:01",
         "phase": "盘前",
         "tag": "海外",
-        "text": "SMBC日兴证券策略师：美国通胀强劲推升美联储加息预期 日本央行或被迫跟进收紧政策",
+        "text": "周四你需要知道的隔夜全球要闻：美联储纪要显示几乎所有官员预计还需加息；微软自研AI芯片首度引入英特尔封装技术；英伟达董事会已接触Arm CEO",
+        "secs": [
+          "有色金属",
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934400189.html",
+        "raw": 13,
+        "score": 13
+      },
+      {
+        "time": "00:39",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储沃勒：12月可能需要加息50个基点“给人们一点震撼”",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183934260322.html",
+        "raw": 8,
+        "score": 10
+      },
+      {
+        "time": "04:05",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储纪要释放加息信号 戴利强调审慎紧缩的重要性",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934387631.html",
+        "raw": 8,
+        "score": 10
+      },
+      {
+        "time": "07:25",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储会议纪要显示几乎所有官员预计还需加息",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934425725.html",
+        "raw": 8,
+        "score": 10
+      },
+      {
+        "time": "11-18 18:15",
+        "phase": "盘前",
+        "tag": "政策",
+        "text": "国家能源局：引导“水风光+绿色算力”互补支撑 大力发展适应水风光出力特性的“柔性算力”",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183934087477.html",
+        "raw": 10,
+        "score": 10
+      },
+      {
+        "time": "11-18 20:46",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储理事沃勒：若不释放1月加息的信号 应在12月加息50个基点",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183934200571.html",
+        "raw": 8,
+        "score": 10
+      },
+      {
+        "time": "11-18 22:42",
+        "phase": "盘前",
+        "tag": "政策",
+        "text": "欧洲央行行长拉加德表示：人工智能相关资产的估值非常激进",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183934314339.html",
+        "raw": 10,
+        "score": 10
+      },
+      {
+        "time": "02:36",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储理事巴尔表示，通胀“过高”，正给许多家庭带来压力，称若经济表现符合预期，支持进一步加息",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934380533.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "03:02",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储会议纪要：一些官员称12月加息超过25个基点或是合理的",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934380933.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "06:10",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储12月加息25个基点的概率为92.7%",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934407848.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "09:05",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "波士顿动力人形机器人落地半导体制造厂",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信",
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934760588.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "10:13",
+        "phase": "盘中",
+        "tag": "政策",
+        "text": "工信部等两部门公布农业领域机器人典型应用场景",
+        "secs": [
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934882811.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "11-18 16:19",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "电科芯片：卫星导航阵列抗干扰套片解决方案相关芯片已在多个场景实现稳定出货",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信",
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183933990217.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "11-18 18:12",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "行云科技：签署AI词元跨境销售服务合同 累计结算上限20亿元、首期订单2亿元",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183934085119.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "11-18 19:50",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "英伟达扩大芯片供应链合作 数十亿美元支持矽品精密扩产",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183934134775.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "11:18",
+        "phase": "盘中",
+        "tag": "科技",
+        "text": "梁建章：旅行不可能被AI或者机器人替代 中国入境游的增长潜力非常大",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信",
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934912381.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "12:19",
+        "phase": "盘中",
+        "tag": "科技",
+        "text": "OpenAI进军手机领域 富士康旗下富智康集团获组装订单",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934928143.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "12:57",
+        "phase": "盘中",
+        "tag": "科技",
+        "text": "雪榕生物新设智能科技公司 含AI及机器人业务",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信",
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934933926.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "08:48",
+        "phase": "盘前",
+        "tag": "产业",
+        "text": "中威电子：与海博思创的储能合作已签署订单 有项目落地并形成收入",
+        "secs": [
+          "电力设备",
+          "汽车"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934652997.html",
+        "raw": 6,
+        "score": 6
+      },
+      {
+        "time": "11-18 20:08",
+        "phase": "盘前",
+        "tag": "产业",
+        "text": "中国能建浙江火电中标山东莱阳核电一期2号常规岛建安施工",
+        "secs": [
+          "电力设备",
+          "汽车"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611183934155288.html",
+        "raw": 6,
+        "score": 6
+      },
+      {
+        "time": "13:33",
+        "phase": "盘中",
+        "tag": "产业",
+        "text": "雷神科技中标中央国家机关台式机批量集采",
+        "secs": [
+          "医药生物"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193934959856.html",
+        "raw": 6,
+        "score": 6
+      }
+    ],
+    "attribution": "美联储纪要及官员鹰派表态强化加息预期，海外流动性收紧压制风险偏好，传媒、计算机等成长板块领跌，资金转向家电、食品饮料等防御方向。",
+    "by": "DeepSeek"
+  },
+  "2026-11-20": {
+    "events": [
+      {
+        "time": "11-19 19:34",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "摩根大通预计美联储将连续加息三次，全球流动性收紧预期升温，压制A股风险偏好。",
         "secs": [
           "有色金属",
           "电子"
         ],
         "align": {
-          "name": "有色金属",
-          "chg": -3.01,
+          "name": "电子",
+          "chg": -4.6,
           "side": "bot"
         },
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928395335.html",
-        "raw": 13,
-        "score": 17
+        "url": "https://finance.eastmoney.com/a/202611193935174888.html",
+        "raw": 8,
+        "score": 14,
+        "llm": true
       },
       {
-        "time": "01:10",
+        "time": "06:05",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储12月加息25个基点概率达96.4%，加息预期强化，成长板块承压明显。",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": {
+          "name": "电子",
+          "chg": -4.6,
+          "side": "bot"
+        },
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611203935465435.html",
+        "raw": 8,
+        "score": 12,
+        "llm": true
+      },
+      {
+        "time": "11-19 20:39",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "阿里CEO称AI算力全球供不应求、国内尤其紧缺，但当日电子板块仍大幅领跌。",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193935229962.html",
+        "raw": 8,
+        "score": 8,
+        "llm": true
+      }
+    ],
+    "pool": [
+      {
+        "time": "11-19 19:34",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "摩根大通：预计美联储将加息三次 分别在12月、1月和3月 使利率达到4.5%-4.75%",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": {
+          "name": "电子",
+          "chg": -4.6,
+          "side": "bot"
+        },
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193935174888.html",
+        "raw": 8,
+        "score": 14
+      },
+      {
+        "time": "04:51",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "法巴银行强化美联储加息预期 现预计将连续三次加息",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": {
+          "name": "电子",
+          "chg": -4.6,
+          "side": "bot"
+        },
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611203935452776.html",
+        "raw": 8,
+        "score": 12
+      },
+      {
+        "time": "06:05",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "美联储12月加息25个基点的概率为96.4%",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": {
+          "name": "电子",
+          "chg": -4.6,
+          "side": "bot"
+        },
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611203935465435.html",
+        "raw": 8,
+        "score": 12
+      },
+      {
+        "time": "07:29",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "法国巴黎银行上调美联储加息预期 料连续三次加息25个基点",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": {
+          "name": "电子",
+          "chg": -4.6,
+          "side": "bot"
+        },
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611203935484518.html",
+        "raw": 8,
+        "score": 12
+      },
+      {
+        "time": "11-19 19:40",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "摩根大通预计2028年美联储将降息两次",
+        "secs": [
+          "有色金属",
+          "电子"
+        ],
+        "align": {
+          "name": "电子",
+          "chg": -4.6,
+          "side": "bot"
+        },
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193935184782.html",
+        "raw": 8,
+        "score": 12
+      },
+      {
+        "time": "00:41",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "多家算力、半导体设备上市公司在手订单储备充足",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611203935432752.html",
+        "raw": 8,
+        "score": 10
+      },
+      {
+        "time": "03:20",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "谷歌签约贝索斯旗下蓝色起源 计划2029年一季度发射多颗太空AI算力卫星",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信",
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193935400839.html",
+        "raw": 8,
+        "score": 10
+      },
+      {
+        "time": "11-19 18:59",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "燧原科技：在手订单充沛 并正在与多家国内半导体产业伙伴进行合作",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193935159094.html",
+        "raw": 8,
+        "score": 10
+      },
+      {
+        "time": "11-19 19:47",
         "phase": "盘前",
         "tag": "政策",
-        "text": "瞄准全球央行黄金储备！新加坡推出托管服务 欲打造国际贵金属交易枢纽",
+        "text": "世界黄金协会：9月全球央行公开净购金量达61吨 创今年迄今单月最高纪录",
         "secs": [
           "有色金属",
           "石油石化",
@@ -1142,189 +1550,15 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928663533.html",
-        "raw": 10,
-        "score": 12
-      },
-      {
-        "time": "06:10",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美联储12月加息50个基点的概率为10.4%",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "有色金属",
-          "chg": -3.01,
-          "side": "bot"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123928833856.html",
-        "raw": 8,
-        "score": 12
-      },
-      {
-        "time": "11-11 23:16",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美元升至2025年5月以来最高 美联储加息押注升温",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "有色金属",
-          "chg": -3.01,
-          "side": "bot"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928772219.html",
-        "raw": 8,
-        "score": 12
-      },
-      {
-        "time": "11-11 23:36",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "野村现预计美联储今年12月和明年3月各加息一次 因通胀高于预期",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "有色金属",
-          "chg": -3.01,
-          "side": "bot"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928782755.html",
-        "raw": 8,
-        "score": 12
-      },
-      {
-        "time": "11-11 15:39",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "海外巨头集体押注！机器人产业渐成AI新战场 港股多只概念股逆势上涨",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信",
-          "机械设备",
-          "国防军工",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928381919.html",
-        "raw": 8,
-        "score": 10
-      },
-      {
-        "time": "11-11 18:34",
-        "phase": "盘前",
-        "tag": "政策",
-        "text": "工信部公开征求《半导体集成电路 融合视觉传感器测试方法》等46项推荐性国家标准计划项目意见",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928525925.html",
+        "url": "https://finance.eastmoney.com/a/202611193935192569.html",
         "raw": 10,
         "score": 10
       },
       {
-        "time": "02:09",
+        "time": "01:55",
         "phase": "盘前",
-        "tag": "科技",
-        "text": "美联航据悉正在禁止AI机器人代客预订航班 Expedia涨幅扩大至3.5%",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信",
-          "机械设备",
-          "国防军工",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123928810493.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "09:58",
-        "phase": "盘中",
-        "tag": "科技",
-        "text": "锐翔智能：光模块设备获索尔思订单",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929297040.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-11 16:47",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "英杰电气：目前公司半导体业务订单和营收均实现快速增长",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928449674.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-11 18:14",
-        "phase": "盘前",
-        "tag": "政策",
-        "text": "国家能源局：增强能源安全韧性和抗风险能力 大力推动新型电网建设",
-        "secs": [
-          "电力设备",
-          "汽车"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928514074.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-11 23:42",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "锐翔智能：在光模块产线的自动化物流以及光模块组装自动化产线方面均已收获相应订单",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928784642.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "13:03",
-        "phase": "盘中",
         "tag": "海外",
-        "text": "欧盟和英国将推迟对电动汽车征收10%关税",
+        "text": "芝加哥联储主席古尔斯比称：关税对通胀的影响现在应已消退",
         "secs": [
           "电子",
           "机械设备",
@@ -1332,90 +1566,99 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929359389.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "14:47",
-        "phase": "盘中",
-        "tag": "科技",
-        "text": "李飞飞对话苏姿丰：机器人将成为“算力新引擎”",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信",
-          "机械设备",
-          "国防军工",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929431741.html",
+        "url": "https://finance.eastmoney.com/a/202611203935440170.html",
         "raw": 8,
         "score": 8
       },
       {
         "time": "10:36",
         "phase": "盘中",
-        "tag": "产业",
-        "text": "冰雪旅游拉开序幕 南方游客撑起了六成订单",
+        "tag": "科技",
+        "text": "智元机器人入股芯片热管理解决方案提供商海纳智冷",
         "secs": [
-          "食品饮料",
-          "社会服务",
-          "商贸零售"
+          "电子",
+          "计算机",
+          "通信",
+          "机械设备",
+          "国防军工",
+          "电力设备"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929317089.html",
-        "raw": 6,
-        "score": 6
+        "url": "https://finance.eastmoney.com/a/202611203935944259.html",
+        "raw": 8,
+        "score": 8
       },
       {
-        "time": "11-11 15:50",
+        "time": "11-19 15:31",
         "phase": "盘前",
-        "tag": "产业",
-        "text": "金杯电工：中标华润置地低压电缆集采项目",
+        "tag": "政策",
+        "text": "商务部：智能眼镜、外骨骼助力器、具身智能机器人等智能新品销售额高速增长",
         "secs": [
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193935017832.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "11-19 15:33",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "先锋精科：半导体装备资本开支未出现下行迹象 公司在手订单处于高增长状态",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193935018129.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "11-19 16:29",
+        "phase": "盘前",
+        "tag": "海外",
+        "text": "欧盟对华光缆发起第一次反倾销日落复审调查",
+        "secs": [
+          "电子",
+          "机械设备",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193935058757.html",
+        "raw": 8,
+        "score": 8
+      },
+      {
+        "time": "11-19 17:37",
+        "phase": "盘前",
+        "tag": "科技",
+        "text": "荣联科技：成为2026年存储设备集采项目01包、04包中选供应商 成交金额8.49亿元",
+        "secs": [
+          "电子",
+          "计算机",
+          "通信",
           "医药生物"
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611113928391011.html",
-        "raw": 6,
-        "score": 6
-      }
-    ],
-    "attribution": "美国通胀强劲推升美联储加息预期，美元走强、海外流动性收紧，压制A股风险偏好，传媒通信等成长板块领跌。",
-    "by": "DeepSeek"
-  },
-  "2026-11-13": {
-    "events": [
-      {
-        "time": "00:53",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美元触及19个月新高，美联储加息预期升温，压制A股风险偏好与外资流入。",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": -3.75,
-          "side": "bot"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929900475.html",
+        "url": "https://finance.eastmoney.com/a/202611193935106624.html",
         "raw": 8,
-        "score": 14,
-        "llm": true
+        "score": 8
       },
       {
-        "time": "10:18",
-        "phase": "盘中",
+        "time": "11-19 20:39",
+        "phase": "盘前",
         "tag": "科技",
-        "text": "中芯国际称AI算力供不应求、2027年代工产能紧缺，盘中强化科技板块承压预期。",
+        "text": "阿里CEO吴泳铭：AI算力全球依然供不应求 国内近两年尤其紧缺",
         "secs": [
           "电子",
           "计算机",
@@ -1423,330 +1666,15 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611133930562966.html",
-        "raw": 8,
-        "score": 8,
-        "llm": true
-      },
-      {
-        "time": "08:33",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "巨头算力订单拉动数据中心扩张，AI基建融资受检验，电子通信板块领跌。",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929975764.html",
-        "raw": 8,
-        "score": 8,
-        "llm": true
-      }
-    ],
-    "pool": [
-      {
-        "time": "00:53",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美元触及19个月新高 美联储加息预期持续升温",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": -3.75,
-          "side": "bot"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929900475.html",
-        "raw": 8,
-        "score": 14
-      },
-      {
-        "time": "07:27",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美联储公布2027年议息会议日程 10月会议不作利率决议、专门讨论货币政策战略",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": -3.75,
-          "side": "bot"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611133930099737.html",
-        "raw": 8,
-        "score": 14
-      },
-      {
-        "time": "06:17",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美联储12月加息50个基点的概率为15.3%",
-        "secs": [
-          "有色金属",
-          "电子"
-        ],
-        "align": {
-          "name": "电子",
-          "chg": -3.75,
-          "side": "bot"
-        },
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611133930078772.html",
-        "raw": 8,
-        "score": 12
-      },
-      {
-        "time": "07:15",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "算力扩容倒逼电力迭代 储能增量空间打开 业内预计全固态电池2035年规模化可期",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信",
-          "机械设备",
-          "国防军工",
-          "电力设备",
-          "汽车"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611133930047031.html",
-        "raw": 11,
-        "score": 11
-      },
-      {
-        "time": "04:20",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "墨西哥总统回应特朗普关税威胁：没有移民队伍抵达美墨边境",
-        "secs": [
-          "电子",
-          "机械设备",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611133930054524.html",
+        "url": "https://finance.eastmoney.com/a/202611193935229962.html",
         "raw": 8,
         "score": 8
       },
       {
-        "time": "08:33",
+        "time": "05:36",
         "phase": "盘前",
-        "tag": "科技",
-        "text": "巨头算力订单拉动数据中心扩张 AI基建融资路径迎检验",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929975764.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "08:51",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "金固股份、上纬新材等成立机器人公司，含多项AI业务",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信",
-          "机械设备",
-          "国防军工",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611133930330945.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "10:18",
-        "phase": "盘中",
-        "tag": "科技",
-        "text": "中芯国际赵海军：AI算力供不应求，2027年半导体代工产能将非常紧缺",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611133930562966.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-12 15:07",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "美国对涉华聚四亚甲基醚乙二醇作出反倾销初裁",
-        "secs": [
-          "电子",
-          "机械设备",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929443446.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-12 15:46",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "美联航将禁止AI机器人预订机票",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信",
-          "机械设备",
-          "国防军工",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929469032.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-12 15:58",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "机器人制造商Agile Robots融资5亿美元 投资方包括软银和英伟达",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信",
-          "机械设备",
-          "国防军工",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929570247.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-12 16:57",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "美银：预计台积电2027年资本开支或达900亿美元 先进制程扩产加速",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929671890.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-12 18:27",
-        "phase": "盘前",
-        "tag": "科技",
-        "text": "德国机器人公司Agile Robots获软银、英伟达投资 估值达85亿美元",
-        "secs": [
-          "电子",
-          "计算机",
-          "通信",
-          "机械设备",
-          "国防军工",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929734485.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-12 19:06",
-        "phase": "盘前",
-        "tag": "政策",
-        "text": "国家能源局负责人出席“全球电网加速器”倡议高级别活动",
-        "secs": [
-          "电力设备",
-          "汽车"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929762228.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-12 20:18",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "特朗普威胁墨西哥：阻止移民车队 否则关税翻倍",
-        "secs": [
-          "电子",
-          "机械设备",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929806885.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "11-12 20:48",
-        "phase": "盘前",
-        "tag": "海外",
-        "text": "冯德莱恩说欧盟将提出新一轮对俄制裁及援乌方案",
-        "secs": [
-          "电子",
-          "机械设备",
-          "电力设备"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611123929869937.html",
-        "raw": 8,
-        "score": 8
-      },
-      {
-        "time": "12:02",
-        "phase": "盘中",
-        "tag": "产业",
-        "text": "理奇智能：非锂电物料智能处理系统及设备在手订单金额近3亿元",
-        "secs": [
-          "电力设备",
-          "汽车"
-        ],
-        "align": null,
-        "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611133930591979.html",
-        "raw": 6,
-        "score": 6
-      },
-      {
-        "time": "12:50",
-        "phase": "盘中",
         "tag": "主题",
-        "text": "肇民科技：积极布局人形机器人、储能、航空、动力电池等行业",
+        "text": "锂企“试水”金属锂 加码固态电池材料",
         "secs": [
           "机械设备",
           "国防军工",
@@ -1755,12 +1683,44 @@
         ],
         "align": null,
         "src": "东方财富",
-        "url": "https://finance.eastmoney.com/a/202611133930602872.html",
+        "url": "https://finance.eastmoney.com/a/202611203935442328.html",
+        "raw": 6,
+        "score": 6
+      },
+      {
+        "time": "11-19 16:11",
+        "phase": "盘前",
+        "tag": "产业",
+        "text": "黑芝麻智能在深圳成立具身智能总部 已锁定多家头部机器人量产订单",
+        "secs": [
+          "机械设备",
+          "国防军工",
+          "电力设备"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193935047494.html",
+        "raw": 6,
+        "score": 6
+      },
+      {
+        "time": "11-19 17:22",
+        "phase": "盘前",
+        "tag": "新能源",
+        "text": "TCL中环四标段入围中能建2026—2027年度光伏组件集采",
+        "secs": [
+          "电力设备",
+          "汽车",
+          "医药生物"
+        ],
+        "align": null,
+        "src": "东方财富",
+        "url": "https://finance.eastmoney.com/a/202611193935096735.html",
         "raw": 6,
         "score": 6
       }
     ],
-    "attribution": "美元走强叠加美联储加息预期升温压制风险偏好，AI算力与半导体产能紧缺担忧发酵，通信电子领跌，资金转向家电银行食品饮料防御。",
+    "attribution": "美联储连续加息预期升温压制全球风险偏好，叠加AI算力紧缺担忧，电子、机械等成长板块领跌，资金转向银行、煤炭等防御板块。",
     "by": "DeepSeek"
   }
 }

@@ -1,0 +1,324 @@
+[
+ {
+  "time": "11-17 15:20",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "外交部回应美升级芯片出口管制：典型的经济胁迫和“长臂管辖” 中方将采取必要措施",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932835042.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "11-17 15:59",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "三星收缩8英寸代工业务 韩芯片设计企业面临断供风险",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932865348.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "11-17 22:25",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "英伟达董事会设立国家安全与出口管制监督委员会",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173933218472.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "06:23",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储12月加息25个基点的概率为96.8%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": {
+   "name": "有色金属",
+   "chg": -2.81,
+   "side": "bot"
+  },
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933336611.html",
+  "raw": 8,
+  "score": 12
+ },
+ {
+  "time": "11-17 20:29",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "美商务部发布限制远程获取先进半导体相关措施 中方回应",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173933075287.html",
+  "raw": 10,
+  "score": 12
+ },
+ {
+  "time": "11-17 20:33",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储穆萨莱姆表示春季前可能需要“数次”加息",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": {
+   "name": "有色金属",
+   "chg": -2.81,
+   "side": "bot"
+  },
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173933078353.html",
+  "raw": 8,
+  "score": 12
+ },
+ {
+  "time": "12:49",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "英伟达、AMD、三星都来了！机器人独角兽Genesis融资5亿美元",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933865125.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "13:33",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "“国常会上有人表态不会再频繁救市了”系谣言",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933884622.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "06:09",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "英伟达称云产业的未交订单目前达到2.5万亿美元，较仅三个月前的2万亿美元增加",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933332534.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:27",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "英伟达临时CEO：云计算行业订单积压规模已达2.5万亿美元",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933355851.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:21",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "打消50基点预期？美联储“三把手”：当前无需激进举措 加息节奏看AI！",
+  "secs": [
+   "有色金属",
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933571721.html",
+  "raw": 6,
+  "score": 8
+ },
+ {
+  "time": "08:22",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "英国对以色列定居点企业实施制裁",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933569929.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:23",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "英伟达2027财年Q3财报会：上调2028财年营收增长预期至75% 云产业未交付订单较Q2增加5000亿美元至25000亿美元",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933570366.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "10:40",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "消息称英伟达安抚机器人生态伙伴 “物理 AI”投资不会急刹车",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933833179.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11-17 17:40",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "中芯国际：车规芯片订单需求自下半年开始明显提升",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932950537.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11-17 18:26",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "北京：鼓励工厂（算力设施）因地制宜开发利用分布式光伏等可再生能源 探索开展绿电直连",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173932970249.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11-17 21:39",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "雷军APEC谈AI：下一步是走进物理世界 小米机器人已完成连续8小时作业",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611173933165081.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "13:46",
+  "phase": "盘中",
+  "tag": "制度",
+  "text": "汇金通等投资成立智算科技公司",
+  "secs": [
+   "非银金融"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933891614.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "14:05",
+  "phase": "盘中",
+  "tag": "产业",
+  "text": "艾芬达子公司浙江云芯获北美头部机器人企业订单",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933902686.html",
+  "raw": 6,
+  "score": 6
+ }
+]

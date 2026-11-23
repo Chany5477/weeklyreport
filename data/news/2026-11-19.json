@@ -1,0 +1,340 @@
+[
+ {
+  "time": "06:01",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "周四你需要知道的隔夜全球要闻：美联储纪要显示几乎所有官员预计还需加息；微软自研AI芯片首度引入英特尔封装技术；英伟达董事会已接触Arm CEO",
+  "secs": [
+   "有色金属",
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934400189.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "00:39",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储沃勒：12月可能需要加息50个基点“给人们一点震撼”",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183934260322.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "04:05",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储纪要释放加息信号 戴利强调审慎紧缩的重要性",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934387631.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "07:25",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储会议纪要显示几乎所有官员预计还需加息",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934425725.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "11-18 18:15",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "国家能源局：引导“水风光+绿色算力”互补支撑 大力发展适应水风光出力特性的“柔性算力”",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183934087477.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "11-18 20:46",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储理事沃勒：若不释放1月加息的信号 应在12月加息50个基点",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183934200571.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "11-18 22:42",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "欧洲央行行长拉加德表示：人工智能相关资产的估值非常激进",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183934314339.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "02:36",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储理事巴尔表示，通胀“过高”，正给许多家庭带来压力，称若经济表现符合预期，支持进一步加息",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934380533.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "03:02",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储会议纪要：一些官员称12月加息超过25个基点或是合理的",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934380933.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "06:10",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储12月加息25个基点的概率为92.7%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934407848.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "09:05",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "波士顿动力人形机器人落地半导体制造厂",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934760588.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "10:13",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "工信部等两部门公布农业领域机器人典型应用场景",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934882811.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11-18 16:19",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "电科芯片：卫星导航阵列抗干扰套片解决方案相关芯片已在多个场景实现稳定出货",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183933990217.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11-18 18:12",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "行云科技：签署AI词元跨境销售服务合同 累计结算上限20亿元、首期订单2亿元",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183934085119.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11-18 19:50",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "英伟达扩大芯片供应链合作 数十亿美元支持矽品精密扩产",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183934134775.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11:18",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "梁建章：旅行不可能被AI或者机器人替代 中国入境游的增长潜力非常大",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934912381.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12:19",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "OpenAI进军手机领域 富士康旗下富智康集团获组装订单",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934928143.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12:57",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "雪榕生物新设智能科技公司 含AI及机器人业务",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934933926.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:48",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "中威电子：与海博思创的储能合作已签署订单 有项目落地并形成收入",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934652997.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "11-18 20:08",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "中国能建浙江火电中标山东莱阳核电一期2号常规岛建安施工",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611183934155288.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "13:33",
+  "phase": "盘中",
+  "tag": "产业",
+  "text": "雷神科技中标中央国家机关台式机批量集采",
+  "secs": [
+   "医药生物"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202611193934959856.html",
+  "raw": 6,
+  "score": 6
+ }
+]
