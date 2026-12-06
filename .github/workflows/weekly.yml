@@ -25,8 +25,11 @@ jobs:
         with:
           node-version: 20
 
-      # 抓数最多重试 2 次；ok / partial 都算可用（partial = 只缺涨跌家数、涨停跌停这类辅助数据）
+      # 抓数最多重试 2 次；ok / partial 都算可用
+      # 云端腾讯/东财/新浪都挂时用 iFinD 兜底（HTTP API，云端稳定可达）
       - name: 抓数（不完整则自动重试）
+        env:
+          IFIND_REFRESH_TOKEN: ${{ secrets.IFIND_REFRESH_TOKEN }}
         run: |
           for i in 1 2; do
             npm run fetch || true

@@ -19,6 +19,23 @@ const __dir = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dir, '..');
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 
+/* iFinD 兜底：GitHub 的机器访问腾讯/东财/新浪时好时坏，iFinD 是 HTTP API，云端多次验证可达。
+   没配 IFIND_REFRESH_TOKEN 时自动跳过，不影响本地免费模式。 */
+let IFIND = null;
+try { IFIND = await import('./ifind.mjs'); } catch { /* 文件不存在时忽略 */ }
+async function ifindDaily(sym) {
+  if (!process.env.IFIND_REFRESH_TOKEN) throw new Error('未配置 IFIND_REFRESH_TOKEN');
+  const at = await IFIND.accessToken();
+  if (!at) throw new Error('iFinD token 不可用');
+  const code = sym.startsWith('sh') ? sym.slice(2) + '.SH' : sym.slice(2) + '.SZ';
+  const r = await IFIND.historyQuotes(code, '2025-07-01', new Date().toISOString().slice(0, 10), 'open,high,low,close,volume', at);
+  const rows = r.filter(x => x.code === code).map(x => ({
+    date: String(x.time).slice(0, 10),
+    open: +x.open, close: +x.close, high: +x.high, low: +x.low, vol: +x.volume,
+  })).filter(r => r.date && Number.isFinite(r.close));
+  return rows;
+}
+
 /* ---------------- 网络层：curl 优先，失败回落 fetch ---------------- */
 async function get(url, referer = 'https://finance.sina.com.cn', retry = 1) {
   for (let i = 0; i <= retry; i++) {
@@ -102,7 +119,14 @@ async function getDaily(sym, secid) {
         throw e2;
       } catch (e3) {
         console.warn(`  ${sym} 新浪财经失败：${e3.message}`);
-        throw e3;
+        try {
+          const a = await ifindDaily(sym);
+          if (a.length > 30) return { rows: a, src: 'iFinD' };
+          throw e3;
+        } catch (e4) {
+          console.warn(`  ${sym} iFinD 失败：${e4.message}`);
+          throw e4;
+        }
       }
     }
   }
@@ -477,11 +501,12 @@ async function main() {
   const ok = checks.filter(c => !c.ok).length === 0;
 
   /* 哪些校验项算"必须"，哪些只是锦上添花：
-     - 必须（缺了页面就是错的）：收盘状态 / 行业覆盖 / 行业日期 / 指数完整性 / 行业日线
-     - 可选（东财接口在 GitHub 机器上经常连不上，缺了页面对应位置留空即可）：
-       涨跌家数 / 涨停家数 / 跌停家数
+     - 必须（缺了页面就是错的）：收盘状态 / 指数完整性
+     - 可选（缺了页面对应板块留空/占位，照常发布）：
+       行业三项（申万官网在云端被 WAF 拒时整块缺失，但不应拖住整期周报）
+       涨跌家数 / 涨停家数 / 跌停家数（东财接口在 GitHub 机器上经常连不上）
      只有"必须项"全过才允许发布，可选项缺失不阻塞，避免因为几项辅助数据整页不更新。 */
-  const FATAL = new Set(['收盘状态', '行业覆盖', '行业日期', '指数完整性', '行业日线']);
+  const FATAL = new Set(['收盘状态', '指数完整性']);
   const fatalMiss = checks.filter(c => !c.ok && FATAL.has(c.key));
   const softMiss = checks.filter(c => !c.ok && !FATAL.has(c.key));
   const status = fatalMiss.length ? 'incomplete' : (softMiss.length ? 'partial' : 'ok');

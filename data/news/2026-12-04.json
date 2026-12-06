@@ -1,0 +1,303 @@
+[
+ {
+  "time": "06:03",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "周五你需要知道的隔夜全球要闻：特朗普呼吁美联储降息，黄仁勋出席美国参议院听证会，美股量子计算、光通信、存储板块大涨",
+  "secs": [
+   "有色金属",
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612043946988531.html",
+  "raw": 16,
+  "score": 16
+ },
+ {
+  "time": "07:26",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "建筑央企抢滩“六张网”：水网、电网、算力网订单增长",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612043947006545.html",
+  "raw": 11,
+  "score": 11
+ },
+ {
+  "time": "01:39",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "AI成全球央行宏观分析对象 中国将完善融资支持体系",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612043946942314.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-03 16:26",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "商务部：1-10月我国服务进出口总额63993.9亿元 同比增长8.7%",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946546785.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "06:07",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储12月加息25个基点的概率为91.9%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612043946987995.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:21",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "马斯克在特斯拉股东大会力推机器人与AI战略 回避SpaceX合并议题",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612043947004542.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:07",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "中信证券：美联储加息周期仍在上半场 配置方向仍可适度向避险资产倾斜",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612043947201571.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11:11",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "欧盟对涉华床垫发起反倾销调查",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612043947514144.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-03 15:14",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "深圳加码！聚焦AI、机器人、6G等前沿产业",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946492218.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-03 17:42",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "币安联合创始人何一：AI与量子计算尚未对主流公链构成威胁 行业各方应共同探索用AI增强防御能力",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946615264.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-03 17:57",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "工信部量子信息标委会任命各工作组组长、副组长",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946624854.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-03 19:41",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "上海：在芯片设计制造、创新药研发、通用人工智能等产业链核心环节 开展专利挖掘、全球布局与侵权风险预警",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "医药生物"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946689584.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-03 20:30",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "摩根大通：美联储料连续三次加息 利率将升至4.50%—4.75%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946737660.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-03 20:51",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "湖南启动“人工智能进万家”活动 以旧换新拓展智能消费空间",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "食品饮料",
+   "社会服务",
+   "商贸零售"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946757727.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-03 22:22",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "墨西哥总统辛鲍姆：对与美国达成贸易协议持乐观态度 寻求降低汽车、铝和钢铁关税",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946878539.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12:11",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "欧盟对涉华可持续航空燃料发起反倾销调查",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612043947535424.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12:24",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "欧盟对华草酸发起反倾销部分中期复审调查",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612043947538368.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "09:28",
+  "phase": "盘前",
+  "tag": "主题",
+  "text": "中辰股份：目前暂无核聚变、核电、超导相关业务",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612043947448783.html",
+  "raw": 6,
+  "score": 6
+ }
+]

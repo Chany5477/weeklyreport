@@ -1,0 +1,231 @@
+[
+ {
+  "time": "09:47",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "潘功胜：中国人民银行将进一步完善人工智能企业融资支持体系",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946319895.html",
+  "raw": 10,
+  "score": 12
+ },
+ {
+  "time": "04:47",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "美国政府回应AI冲击加密技术：尚未构成广泛威胁 但后量子安全升级迫在眉睫",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033945829077.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "09:51",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "央行行长潘功胜：全球人工智能产业链高度关联 一国人工智能相关风险可能通过金融市场跨境外溢",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946320566.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "01:13",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "英国宣布将制裁俄版“星链”研发企业",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033945810692.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "06:16",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储12月加息25个基点的概率为91.5%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033945851348.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:00",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "中信建投：12月物理AI及机器人有望迎来新催化 流动性改善预期下建议做多",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946049392.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "10:32",
+  "phase": "盘中",
+  "tag": "汇率",
+  "text": "数据显示 今日MMLC电池级碳酸锂（早盘）价格较昨日上涨1750元/吨 中间价报88100元/吨",
+  "secs": [
+   "银行",
+   "有色金属",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946358228.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11:28",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "生益科技：公司取得更多高端存储、智能驾驶、光模块、AI服务器及电源等国际化大客户的认证及订单突破",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946384174.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-02 15:28",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美国作出固定式和便携式空气压缩机反倾销初裁",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612023945322035.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-02 18:17",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "国家发改委价格成本和认证中心赴中国化学与物理电源行业协会储能应用分会开展储能行业调研",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612023945467086.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-02 19:11",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "加拿大蒙特利尔银行预计美联储未来数月将再加息两次",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612023945501887.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-02 19:54",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "德龙激光：光通信光模块加工设备业务已接到持续订单",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612023945554486.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-02 20:01",
+  "phase": "盘前",
+  "tag": "制度",
+  "text": "汇金科技：控股股东及其一致行动人终止转让公司6%股份",
+  "secs": [
+   "非银金融"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612023945559924.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "13:19",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "深圳：聚焦集成电路、人工智能、机器人等产业集中发力",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612033946423340.html",
+  "raw": 8,
+  "score": 8
+ }
+]
