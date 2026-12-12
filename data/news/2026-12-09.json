@@ -1,0 +1,199 @@
+[
+ {
+  "time": "00:14",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储今年最后一次利率决议将至：加息路径再起分歧",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083950394443.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "07:52",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "三星Q4再提价20%！存储行情从“齐涨”走向“分化”(附股)",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612093950620472.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "03:01",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "SOFR期权头寸押注2027年底前美联储多次降息",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612093950460311.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "04:15",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "苹果公司计划明年推出其人工智能桌面机器人",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612093950464094.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:49",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "印度已同意大幅降低对加拿大航空航天出口产品的关税",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612093950596376.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "09:13",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储12月加息25个基点的概率为94.9%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612093950881514.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "10:48",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "天融信中标中国移动国际AI安全项目",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612093950990466.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11:00",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "美国总统特朗普的助手娜塔莉·哈普向美联储委员会成员发送电子邮件 要求降息",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612093950996652.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-08 15:44",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "上声电子：关税问题目前对公司海外布局没有产生显著影响",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083950021989.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-08 15:55",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "澜起科技：预计在2026年第四季度交付的互连类芯片在手订单金额为人民币25~27.9亿元",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083950033169.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-08 16:37",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "智元机器人精灵G2“入职”华天科技芯片封测产线",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083950078751.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-08 17:02",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "8天4板华立股份：公司不具备量子芯片、光量子整机或底层量子算法的设计及自主研发能力",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083950099561.html",
+  "raw": 8,
+  "score": 8
+ }
+]

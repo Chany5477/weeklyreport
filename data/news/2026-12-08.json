@@ -1,0 +1,282 @@
+[
+ {
+  "time": "00:25",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "政治局会议定调 2027年中国楼市政策主线明确",
+  "secs": [
+   "房地产",
+   "建筑材料"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612073949215498.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "00:04",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "央行连续第25个月增持黄金 11月买入量变少了",
+  "secs": [
+   "有色金属",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612073949201323.html",
+  "raw": 10,
+  "score": 12
+ },
+ {
+  "time": "12-07 16:03",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "中国央行连续第25个月增持黄金",
+  "secs": [
+   "有色金属",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612073948900019.html",
+  "raw": 10,
+  "score": 12
+ },
+ {
+  "time": "00:11",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "信号明确！政治局会议部署稳市机制",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612073949164817.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "08:35",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "中国央行已连续第25个月增持黄金 黄金有望迎新一轮配置资金流入",
+  "secs": [
+   "有色金属",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083949479046.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "01:27",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "Ebury预计美联储12月加息将是本轮最后一次 美元料承压",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083949319336.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "05:34",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美国银行建议逢低买入美元 预计美联储将连续加息三次",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083949342657.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "06:18",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储本周加息25个基点的概率为94.6%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083949352765.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "10:30",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "曹操出行成立智行科技公司 含AI及机器人业务",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083949852949.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "10:40",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "灵心巧手与继峰股份战略合作 布局物理AI与机器人灵巧操作",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083949863694.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-07 16:03",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "安孚科技：旗下“传应”锂锰纽扣电池已适配华为TAG定位器等产品并实现供应合作",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612073948902810.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-07 16:10",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "乌克兰对华农药启动反倾销调查",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612073948906749.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-07 16:42",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "AI聊天机器人倾向于向散户推荐指数基金 或助被动投资掀起更高浪潮",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612073948935068.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-07 17:51",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "华立股份：公司不具备量子芯片、光量子整机或底层量子算法的设计及自主研发能力",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612073948993430.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-07 19:16",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "工信部公开征求《锂离子电池编码规则》等3项强制性国家标准（征求意见稿）意见",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612073949064966.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12:07",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "兰剑智能：新设立的子公司将聚焦物理AI、物流具身智能机器人",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083949902332.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "13:43",
+  "phase": "盘中",
+  "tag": "产业",
+  "text": "兰剑智能：在手订单充足 后续将发力高毛利的海外及机器人业务",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612083949950439.html",
+  "raw": 6,
+  "score": 6
+ }
+]

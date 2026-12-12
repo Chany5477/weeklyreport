@@ -1,0 +1,335 @@
+[
+ {
+  "time": "12-10 18:09",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "中央经济工作会议：要实施适度宽松的货币政策 综合运用降准降息等多种货币政策工具 保持流动性充裕",
+  "secs": [
+   "银行",
+   "非银金融",
+   "房地产"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612103952418435.html",
+  "raw": 16,
+  "score": 18
+ },
+ {
+  "time": "12-10 21:02",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储顶住白宫压力加息 特朗普重塑央行之路受阻",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612103952594210.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "00:10",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美国大型银行股逼近熊市 CPI未能扭转美联储加息预期",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113952738113.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "00:20",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "“新美联储通讯社”：单月CPI数据不足以改变美联储加息路径 利率仍面临进一步上行风险",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113952740143.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "10:06",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "工信部公开征求《半导体器件的机械标准化 第4部分：半导体器件封装外形的分类和编码体系》等20项推荐性国家标准报批意见",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113953275276.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-10 16:20",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "世界黄金协会：预计2027年全球央行购金量将高于约700吨的十年平均水平",
+  "secs": [
+   "有色金属",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612103952322770.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-10 16:32",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "瑞士央行预计2027年GDP增长约1.5%",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612103952338215.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-10 16:50",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "汇顶科技：美国商务部近期针对芯片相关政策暂未对公司产品设计及生产经营产生影响",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612103952353334.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-10 17:05",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "商务部：中国将努力推动世贸组织与时俱进 积极探索制定人工智能等新兴领域的新规则",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612103952383527.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-10 19:44",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "芯片元器件迎来新一轮涨价",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612103952510091.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "12-10 20:00",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "欧洲央行加码AI风险审查 银行信贷敞口成重点",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612103952541493.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "00:52",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "欧盟第22轮对俄制裁谈判陷入僵局",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113952747390.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "03:13",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "特朗普将美国股市下跌归咎于美联储 重申美联储应该降息",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113952763088.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "06:18",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储明年1月加息25个基点的概率为71.2%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113952789379.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:27",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储加息落地 国际金价上演“过山车”行情",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113952809996.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:47",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "银河证券：中央经济工作会议进一步明确2027年宏观政策取向与经济工作重点",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113952910752.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:37",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "华泰证券：AI或加速密码向后量子标准迁移 网络安全、金融科技和量子计算等板块或受益",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113953035633.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "10:21",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "美国德州电网运营商推迟18个AI项目 引发对数据中心建设的担忧",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113953285637.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-10 15:09",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "中国关税总水平降至7.3% 低于加入世贸组织承诺",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612103952259430.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12:40",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "机构：全球加速转向后量子密码 带动网络通信、存储器升级",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113953338020.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "14:46",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "SK集团会长：AI智能体和人形机器人将支撑存储芯片需求保持强劲",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612113953396318.html",
+  "raw": 8,
+  "score": 8
+ }
+]
