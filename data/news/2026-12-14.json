@@ -1,0 +1,352 @@
+[
+ {
+  "time": "12-12 06:15",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "周六你需要知道的隔夜全球要闻：多位美联储官员呼吁继续加息 交易员基本撤销对美联储2027年加息超过两次的押注 OpenAI或于2027年初进行IPO 国际原油期货大跌约6%",
+  "secs": [
+   "有色金属",
+   "电子",
+   "石油石化",
+   "交通运输",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612123953951244.html",
+  "raw": 18,
+  "score": 18
+ },
+ {
+  "time": "13:33",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "机构：中央经济工作会议部署重大工程建设 关注AI应用及“六张网”投资机会",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954599493.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "11:31",
+  "phase": "盘中",
+  "tag": "数据",
+  "text": "彭博经济学家：过去一年AI投资对美国实际GDP增速的平均贡献约0.5%",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954556964.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-12 08:39",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "鹰派群舞！美联储官员密集表达对通胀的担忧 1月加息预期飙升",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612123954146783.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "12-13 14:00",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "周末要闻汇总：国常会重磅部署 靠前发力保持明年经济平稳运行",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612133954304639.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "09:43",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "GPT-6.3 Astra重磅发布，物理AI再迎模型迭代！机器人产业链早盘集体亢奋",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954492246.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "09:51",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "翼菲科技成立物流机器人及半导体设备公司",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954501350.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "09:59",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "商务部新闻发言人就将德国辛德豪瑟材料有限公司移出出口管制管控名单答记者问",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954502428.html",
+  "raw": 6,
+  "score": 8
+ },
+ {
+  "time": "10:53",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "供应链消息：台积电下季度成熟制程价格涨幅约一成 部分下游IC设计公司也将涨价",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954536182.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11:56",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "吉大正元：“密码+AI”、抗量子密码短期商业化仍存较多瓶颈",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954564993.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-12 18:12",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "海辰储能王鹏程：预计AI数据中心储能方案将于2027年真正进入商业化阶段",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612123954228342.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12:10",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "国投智能：公司相关AI技术已在保安机器人等对应场景落地应用",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954567029.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "13:22",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "美国正对关键量子和半导体商品实施全球范围出口许可要求",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954590361.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "14:41",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "摩根士丹利预计美联储将在明年1月、3月和4月加息",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954635269.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "14:51",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "LG电子成为首家获得全球物理AI安全认证的机器人制造商",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954640951.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:46",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "长时储能需求加速释放 头部企业订单排产至明年底",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954401813.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "08:02",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "中金：看好2027年特高压高景气延续，出海方向有望迎来订单与盈利双增",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954438484.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "08:36",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "国产康复机器人企业订单排到明年3月 养老科技市场有望爆发",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954441870.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "08:40",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "中央经济工作会议再提“努力稳住房地产市场” 具体怎么稳？",
+  "secs": [
+   "房地产",
+   "建筑材料"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612133954369198.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "11:29",
+  "phase": "盘中",
+  "tag": "产业",
+  "text": "恩捷股份：预计明年订单继续增长 储能领域是最大增长空间",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954555383.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "12-12 19:00",
+  "phase": "盘前",
+  "tag": "主题",
+  "text": "聚焦电网行业应用场景 国仪公司发布四款量子电流传感器",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612123954233424.html",
+  "raw": 6,
+  "score": 6
+ }
+]

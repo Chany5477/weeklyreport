@@ -1,0 +1,268 @@
+[
+ {
+  "time": "06:48",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "英国11月CPI同比涨幅3.6% 央行加息预期仍存",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957284438.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "08:39",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "贝森特炮轰美联储粗暴加息：缺乏前瞻思维 是美股抛售推手之一",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957344176.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "10:22",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "欧美英12月PMI集体降温：增长失速与通胀黏性交织 央行紧缩路径面临重估",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957769594.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "06:15",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储明年1月加息25个基点的概率为80.4%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957279881.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "10:25",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "OpenAI电脑操作AI工具Skydive破圈控制宇树机器人 37秒把可乐放进抽屉",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957770864.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "10:43",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "豆包发布世界模型，机器人冲击八连涨！机构：物理AI或迈向放量前夜",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957781864.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-16 15:37",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "中美是否就关税、稀土等问题的休战延长达成协议？外交部回应",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "有色金属",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612163956842373.html",
+  "raw": 6,
+  "score": 8
+ },
+ {
+  "time": "12-16 18:18",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "福龙马与华为云联合发布环卫机器人",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612163956964161.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-16 21:17",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "报道称巴西卢拉考虑限制对美科技企业出口稀土以反制特朗普关税",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "有色金属",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612163957101132.html",
+  "raw": 6,
+  "score": 8
+ },
+ {
+  "time": "12:27",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "海南封关一年 “零关税”货值享惠386.4亿元",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957820989.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "13:48",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "上海：加快养老机器人、陪伴机器人、人工智能生活助手等智能服务应用",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957848391.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "13:48",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "上海：加速推动多模态智能体与AI手机、服务器、消费级机器人、AI眼镜等智能终端深度融合应用",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957847413.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "14:12",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "开普勒机器人接入OpenAI GPT-6.3 Astra 具身智能能力实现较大提升",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957858225.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:22",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "锂电企业密集调整投资计划 扩产主线走向“优结构、算细账”",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957299532.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "10:26",
+  "phase": "盘中",
+  "tag": "产业",
+  "text": "钠创新能源联合宁德时代中标100MW/200MWh电网侧新型储能项目",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612173957771673.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "12-16 19:14",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "烽火通信旗下长江计算中标中国电信2026年智算超节点集群设备集采项目",
+  "secs": [
+   "医药生物"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612163956997198.html",
+  "raw": 6,
+  "score": 6
+ }
+]

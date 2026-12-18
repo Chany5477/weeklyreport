@@ -1,0 +1,391 @@
+[
+ {
+  "time": "12-14 21:00",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美国对量子、半导体领域相关物项实施出口管制 商务部回应",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信",
+   "国防军工"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954924963.html",
+  "raw": 21,
+  "score": 23
+ },
+ {
+  "time": "12-14 17:27",
+  "phase": "盘前",
+  "tag": "制度",
+  "text": "证监会：加力发挥“国家队”稳市作用 支持中央汇金公司发挥类“平准基金”功能",
+  "secs": [
+   "非银金融"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954760471.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "00:19",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美国总统特朗普表示：美联储工作不到位 如果美联储降息 GDP增长将会更快",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955035088.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "07:45",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "中信建投：美联储加息路径逐渐清晰 黄金股底部抬升",
+  "secs": [
+   "有色金属",
+   "电子",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955144132.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "12-14 17:02",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "央行：11月末广义货币(M2)余额361.04万亿元 同比增长7.1%",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954737740.html",
+  "raw": 10,
+  "score": 12
+ },
+ {
+  "time": "02:59",
+  "phase": "盘前",
+  "tag": "制度",
+  "text": "中央财办：充分发挥中央汇金公司类“平准基金”功能",
+  "secs": [
+   "非银金融"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955053241.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "03:46",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955057232.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "10:30",
+  "phase": "盘中",
+  "tag": "周期",
+  "text": "中科曙光、海光信息董事长历军：2027将迎来中国算力发展的黄金时期",
+  "secs": [
+   "有色金属",
+   "石油石化",
+   "交通运输",
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955583712.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-14 17:09",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "中央财办有关负责同志详解2026年中央经济工作会议精神",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954742995.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "12-14 19:52",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "金融监管总局：加大对科技创新、“六张网”建设等领域支持力度 稳妥实施房地产发展新模式相关融资制度",
+  "secs": [
+   "房地产",
+   "建筑材料"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954879376.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-14 20:14",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "兴业科技：未准确披露拟收购标的资产下游客户不直接涉及光模块客户等实际情况 证监会拟对公司给予警告并处以450万元罚款",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954891341.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "15:00",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "A股三大指数涨跌不一 成交额不足1.4万亿 机器人与半导体板块领涨",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955693250.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "06:19",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储明年1月加息25个基点的概率为82.7%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955081932.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:04",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "含碳锗锡合金展现出不寻常量子效应 可用现有成熟芯片工艺制造",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955094797.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:33",
+  "phase": "盘前",
+  "tag": "货币",
+  "text": "货币政策延续适度宽松 明年降准降息有空间",
+  "secs": [
+   "银行",
+   "非银金融",
+   "房地产"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955082932.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:04",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储官员密集放鹰 穆萨莱姆称加息或延续至明年春季",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955261347.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "09:08",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "赛力斯发布物理AI品牌AIROB 首款消费级机器人12月17日亮相",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955456422.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-14 16:27",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "欧盟对华新乘用车和轻型卡车充气橡胶轮胎作出反补贴终裁并修改反倾销终裁结果",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954710941.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-14 16:27",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "欧盟对原产于中国的三羟甲基丙烷发起反倾销调查",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954710366.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-14 16:27",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "欧盟对涉华双向拉伸聚酰胺薄膜发起反倾销调查",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954710060.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-14 20:49",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "昇腾超节点供不应求 国产算力产业链扩产忙交付",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954920182.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "14:38",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "泽宇智能成立水务科技公司，含AI及机器人业务",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955677684.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "14:57",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "领益智造：公司是多家北美头部AI大模型、机器人巨头核心供应商",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612153955692622.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-14 18:42",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "神州数码：联合体中标3.84亿元南方电网服务器项目",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612143954823950.html",
+  "raw": 6,
+  "score": 6
+ }
+]
