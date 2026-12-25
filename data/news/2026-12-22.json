@@ -1,0 +1,383 @@
+[
+ {
+  "time": "06:55",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美国众议院通过芯片出口管制法案",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223960626478.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "13:21",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "美国会审议通过《2026年出口管制现代化法案》 商务部回应",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961172026.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "10:38",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "美众议院通过涉芯片出口管制法案 欧盟官员发声称“遗憾”",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961123020.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "12-21 21:25",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "证监会刘铁斌：构建行业人工智能应用健康生态 依法严打利用AI非法荐股等行为",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612213960475296.html",
+  "raw": 10,
+  "score": 12
+ },
+ {
+  "time": "12-21 22:45",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "以色列财政部将2027年国内生产总值（GDP）增长预测上调至6.3%",
+  "secs": [],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612213960553630.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "15:00",
+  "phase": "盘中",
+  "tag": "周期",
+  "text": "A股三大指数集体收跌 稀土与白酒板块逆市走强",
+  "secs": [
+   "有色金属",
+   "石油石化",
+   "交通运输",
+   "食品饮料",
+   "社会服务",
+   "商贸零售"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961214660.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "00:13",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "二六三澄清网络安全及抗量子密码业务：无相关在手订单 未开展量子科技业务",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612213960552886.html",
+  "raw": 6,
+  "score": 8
+ },
+ {
+  "time": "06:02",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储明年1月加息25个基点的概率为85%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223960616915.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:36",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "中金：预计美联储将维持鹰派指引，同时保持政策灵活性",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223960680039.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:01",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "中金：美联储鹰派指引越是可信 实际加息次数反而越少",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223960815533.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:22",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "特朗普签署公告，对进口无烟煤加征100%关税",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223960859653.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:30",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "欧盟与英国同意再推迟两年实施电动车和电池原产地规则 避免征收10%关税",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223960864380.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "09:03",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "福龙马成立新能源科技公司，含AI及机器人业务",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223960949866.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "09:06",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "AI竞争向硬件领域延伸 GPT-Ada挑战芯片设计与机器人操作",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223960937083.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-21 15:55",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "半导体硅片供应商环球晶：2027年各尺寸产能均已售罄且已涨价 “情况相当罕见”",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612213960217777.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-21 19:37",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "大华股份：子公司中标36.94亿元人工智能超节点设备采购项目",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612213960379615.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-21 20:22",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "二六三：不存在“网络安全”相关在手订单 未开展“量子科技”及“抗量子密码”相关业务",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612213960420674.html",
+  "raw": 6,
+  "score": 8
+ },
+ {
+  "time": "12:00",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "欧普康视等新设医疗科技公司 含AI及机器人业务",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961151129.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "13:45",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "印度首款自主设计制造量子芯片发布",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961178188.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "14:52",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "美国电网遭AI挤爆 PJM示警：电力缺口达6500兆瓦 数据中心热潮下明夏恐轮流停电",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961210629.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "09:04",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "利元亨周俊雄：固态电池中试整线已交付头部客户 近期订单增加",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223960959784.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "12-21 16:41",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "科林电气：中标国家电网项目总金额约6.79亿元",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612213960258012.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "12-21 17:56",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "亚信集团：不存在量子密码、量子技术等相关的在手订单",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612213960308072.html",
+  "raw": 6,
+  "score": 6
+ }
+]

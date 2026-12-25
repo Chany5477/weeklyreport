@@ -1,0 +1,310 @@
+[
+ {
+  "time": "10:59",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "美国收紧芯片出口管制后 二级GPU市场迎来供应冲击",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612253964224388.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "11:38",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "财政部：将持续深化财税体制改革 研究完善新产业、新业态相关税收政策",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612253964242430.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "10:12",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "花旗最新预测：AI投资放缓 美联储或在2027年下半年降息 6月、9月和11月各降息25个基点",
+  "secs": [
+   "有色金属",
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612253964202414.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "02:14",
+  "phase": "盘前",
+  "tag": "制度",
+  "text": "潘功胜与吴清举行会谈 讨论进一步优化中央汇金公司类“平准基金”功能",
+  "secs": [
+   "非银金融"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612253963707151.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "09:18",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美国的出口管制，中国的突破阶梯 | 人民锐评",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612253964150063.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "12-24 15:13",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "商务部：明年将进一步优化消费品以旧换新政策实施机制 更好发挥政策效能",
+  "secs": [
+   "食品饮料",
+   "社会服务",
+   "商贸零售"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963320217.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "12-24 16:19",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "坚决反对！中国贸促会回应美国国会审议通过《2026年出口管制现代化法案》",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963370478.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "06:26",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储明年1月加息25个基点的概率为85%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612253963728076.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:25",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "海外AIDC储能机遇迸发 国内企业卡位细分场景",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612253963742990.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:30",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "AI撼动密码安全根基 后量子密码迁移按下“加速键”",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612253963743359.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11:05",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "台积电先进制程产能利用率飙至97% 计划2027年提价5%~10%",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612253964228263.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-24 15:14",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "瑞萨电子与日本创企Atom将合作开发人形机器人半导体",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963321033.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-24 16:58",
+  "phase": "盘前",
+  "tag": "制度",
+  "text": "汇金股份：控股股东拟无偿赠与8000万元现金",
+  "secs": [
+   "非银金融"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963401624.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12:52",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "国民技术：具备后量子密码相关能力的芯片已批量出货",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612253964255688.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-24 16:57",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "万泰生物：九价宫颈癌疫苗二期扩产项目延期至2027年12月",
+  "secs": [
+   "医药生物"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963401986.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "12-24 17:32",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "陕建股份：中标12.94亿元光伏耦合绿色特种树脂项目",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963424632.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "12-24 17:35",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "ST国晟：光伏业务板块主要子公司因无订单停产后仍未正式恢复生产",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963428719.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "12-24 19:03",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "润和软件中标电网核心装备企业国产化操作系统项目",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963486219.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "12-24 19:13",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "商务部公示2027年食糖进口关税配额拟分配企业名单",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963494055.html",
+  "raw": 6,
+  "score": 6
+ }
+]

@@ -1,0 +1,235 @@
+[
+ {
+  "time": "12-23 16:41",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "小摩：美出口管制若收紧 日本芯片设备商短期订单或增",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962334413.html",
+  "raw": 16,
+  "score": 16
+ },
+ {
+  "time": "01:30",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "解码中央经济工作会议 加速构建房地产发展新模式 供需协同发力稳市场",
+  "secs": [
+   "房地产",
+   "建筑材料"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243962672956.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "05:43",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "爆表！美联储最青睐通胀指标创三年新高 黄金急跳水 1月加息概率升至85%",
+  "secs": [
+   "有色金属",
+   "电子",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962643964.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "06:36",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "大摩警告美国芯片出口管制新法案或冲击半导体设备行业 特朗普最终决定成市场关注焦点",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962651996.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "12-23 15:21",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "特朗普称仍在考虑是否否决美国芯片出口管制法案 中方回应",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962272774.html",
+  "raw": 13,
+  "score": 15
+ },
+ {
+  "time": "12-23 17:30",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "华安基金：美联储加息收尾 重视黄金配置机会",
+  "secs": [
+   "有色金属",
+   "电子",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962373590.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "08:42",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "特朗普：美国最大的问题不是中国 而是美联储及其荒谬的加息政策！",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243962951547.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "11:54",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "日本央行行长植田和男：人工智能是决定加息时机和步伐的关键因素",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963220726.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-23 18:09",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "央行：11月上海黄金交易所黄金成交7266.6吨 同比增加57.1%",
+  "secs": [
+   "有色金属",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962384939.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-23 20:47",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "工信部：进一步规范稀土领域相关行政处罚裁量工作",
+  "secs": [
+   "有色金属",
+   "石油石化",
+   "交通运输"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962516177.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-23 21:33",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "交易员维持对美联储1月加息的押注",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962555725.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "06:03",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储明年1月加息25个基点的概率为85%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243962704276.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11:30",
+  "phase": "盘中",
+  "tag": "主题",
+  "text": "创业板指涨0.1% 机器人产业链领涨 酒店餐饮跌幅居前",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备",
+   "食品饮料",
+   "社会服务",
+   "商贸零售"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963217074.html",
+  "raw": 6,
+  "score": 8
+ },
+ {
+  "time": "14:41",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "索通发展成立储能科技公司，含AI软件开发业务",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612243963306385.html",
+  "raw": 8,
+  "score": 8
+ }
+]

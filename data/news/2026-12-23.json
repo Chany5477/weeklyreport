@@ -1,0 +1,349 @@
+[
+ {
+  "time": "10:57",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "美国芯片出口管制相关法案待签署 国产自主可控中长期逻辑强化",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962165834.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "14:36",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "特朗普否决芯片出口管制法案概率飙升至62% 其担忧损害对华贸易",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962249195.html",
+  "raw": 13,
+  "score": 13
+ },
+ {
+  "time": "12-22 15:46",
+  "phase": "盘前",
+  "tag": "政策",
+  "text": "美商务部拟阻止中国公司远程访问位于美国数据中心的AI计算能力 外交部驳斥",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961236312.html",
+  "raw": 10,
+  "score": 12
+ },
+ {
+  "time": "10:27",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "日本央行警示AI热潮可能触发金融风险",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962145037.html",
+  "raw": 10,
+  "score": 10
+ },
+ {
+  "time": "12-22 15:44",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "英特尔获中国科技巨头超200万颗AI芯片采购承诺 潜在订单价值最高220亿美元",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961236767.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "12-22 18:35",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "源杰科技：收到约24.6亿元大功率激光器芯片订单",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961363149.html",
+  "raw": 8,
+  "score": 10
+ },
+ {
+  "time": "06:04",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储1月加息25个基点的概率为85%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233961649066.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "07:51",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美联储明年1月加息25个基点的概率为85%",
+  "secs": [
+   "有色金属",
+   "电子"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233961788379.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:53",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "两部门：支持文化创意、旅游、展览等领域经营主体加强数据开发利用 创新“AI伴游”等模式",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "食品饮料",
+   "社会服务",
+   "商贸零售"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233961930843.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11:07",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "机构：机器人将成为CES 2027焦点 预计2035年全球物理AI设备出货量超过3500万台",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962169439.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11:33",
+  "phase": "盘中",
+  "tag": "科技",
+  "text": "中国核电等成立新能源公司，含AI软件开发业务",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962178028.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11:35",
+  "phase": "盘中",
+  "tag": "政策",
+  "text": "国家能源局召开新型电网建设调度协调机制第一次会议",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962178475.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "11:41",
+  "phase": "盘中",
+  "tag": "海外",
+  "text": "委内瑞拉宣布重返欧盟标准普惠制 明年起相关商品输欧将享有零关税或降税优惠",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233962181297.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-22 15:13",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "欧盟对原产于中国的钢制风塔发起第一次反倾销日落复审调查",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961223247.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-22 15:31",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "美芯片出口管制是否影响中美贸易“休战”协议？外交部回应",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备",
+   "计算机",
+   "通信"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961229635.html",
+  "raw": 6,
+  "score": 8
+ },
+ {
+  "time": "12-22 15:45",
+  "phase": "盘前",
+  "tag": "科技",
+  "text": "川崎重工与鸿海将成立AI机器人合资企业",
+  "secs": [
+   "电子",
+   "计算机",
+   "通信",
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961236974.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "12-22 18:00",
+  "phase": "盘前",
+  "tag": "海外",
+  "text": "欧盟与英国再推迟征收电动汽车关税",
+  "secs": [
+   "电子",
+   "机械设备",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961343613.html",
+  "raw": 8,
+  "score": 8
+ },
+ {
+  "time": "08:50",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "核聚变产业重磅大会临近 产业链订单有望持续性增长",
+  "secs": [
+   "机械设备",
+   "国防军工",
+   "电力设备"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612233961894339.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "12-22 15:47",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "大连电瓷：预中标国家电网项目合计约1.01亿元",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961237388.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "12-22 17:22",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "通光线缆：预中标国家电网1.52亿元采购项目",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961323690.html",
+  "raw": 6,
+  "score": 6
+ },
+ {
+  "time": "12-22 19:13",
+  "phase": "盘前",
+  "tag": "产业",
+  "text": "金冠电气：中标国家电网避雷器产品 项目金额3334.16万元",
+  "secs": [
+   "电力设备",
+   "汽车"
+  ],
+  "align": null,
+  "src": "东方财富",
+  "url": "https://finance.eastmoney.com/a/202612223961387071.html",
+  "raw": 6,
+  "score": 6
+ }
+]
